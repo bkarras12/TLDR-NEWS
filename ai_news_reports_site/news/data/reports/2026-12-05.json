@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at_utc": "2026-12-05T21:40:19Z",
+  "generated_at_utc": "2026-12-06T03:48:41Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
@@ -16,22 +16,22 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.1506,
+        "score": -0.1536,
         "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.251, dampened ×0.6 → -0.1506). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.256, dampened ×0.6 → -0.1536). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
           "title": "US military executes Fort Hood attacker by firing squad",
           "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 05 Dec 2026 21:02:42 GMT",
+          "published": "Sat, 05 Dec 2026 21:48:29 GMT",
           "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
           "source": "BBC News"
         },
         {
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 05 Dec 2026 20:30:55 GMT",
+          "published": "Sun, 06 Dec 2026 03:21:21 GMT",
           "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
           "source": "BBC News"
         },
@@ -43,7 +43,7 @@
           "source": "BBC News"
         },
         {
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
           "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
           "published": "Sat, 05 Dec 2026 20:46:13 GMT",
           "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
@@ -108,12 +108,12 @@
       ],
       "ai_report": {
         "key_takeaway": "US military executes Fort Hood attacker by firing squad.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.151). Top story: US military executes Fort Hood attacker by firing squad.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.154). Top story: US military executes Fort Hood attacker by firing squad.",
         "key_themes": [
           "US military executes Fort Hood attacker by firing squad",
           "Three foreigners among eight killed in militant attack on Pakistan mine",
           "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-          "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
           "Pilot rescued after US fighter jet downed in Strait of Hormuz"
         ],
         "notable_headlines": [
@@ -133,7 +133,7 @@
             "signal": "Risk"
           },
           {
-            "headline": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+            "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
             "why_it_matters": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
             "signal": "Risk"
           },
@@ -173,7 +173,7 @@
             "US military executes Fort Hood attacker by firing squad",
             "Three foreigners among eight killed in militant attack on Pakistan mine",
             "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-            "Luigi Mangione's lawyers ask for 25-year maximum sentence"
+            "Luigi Mangione's lawyers ask for 25-year maximum prison sentence"
           ],
           "confidence": "Medium"
         },
@@ -382,11 +382,18 @@
         "feed_url": "https://www.theverge.com/rss/index.xml"
       },
       "sentiment": {
-        "score": 0.2381,
-        "label": "Mixed",
-        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.397, dampened ×0.6 → +0.2381). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": 0.3185,
+        "label": "Positive",
+        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.531, dampened ×0.6 → +0.3185). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "published": "2026-12-05T17:46:47-05:00",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+          "source": "The Verge"
+        },
         {
           "title": "Yo, one of the most pointless apps ever, is back",
           "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
@@ -449,26 +456,24 @@
           "published": "2026-12-04T18:32:35-05:00",
           "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
           "source": "The Verge"
-        },
-        {
-          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-          "published": "2026-12-04T17:57:28-05:00",
-          "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
-          "source": "The Verge"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Yo, one of the most pointless apps ever, is back.",
-        "summary": "10 headlines were curated for this category. Overall sentiment is mixed (0.238). Top story: Yo, one of the most pointless apps ever, is back.",
+        "key_takeaway": "Brooklyn art space faces backlash after hosting Palantir holiday party.",
+        "summary": "10 headlines were curated for this category. Overall sentiment is positive (0.319). Top story: Brooklyn art space faces backlash after hosting Palantir holiday party.",
         "key_themes": [
+          "Brooklyn art space faces backlash after hosting Palantir holiday party",
           "Yo, one of the most pointless apps ever, is back",
           "Fortnite launches its ‘next era’ with a new way to play",
           "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-          "Hallmark’s PlayStation ornament is a great console replica for just $20"
+          "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google"
         ],
         "notable_headlines": [
+          {
+            "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+            "why_it_matters": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…",
+            "signal": "Opportunity"
+          },
           {
             "headline": "Yo, one of the most pointless apps ever, is back",
             "why_it_matters": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac…",
@@ -503,11 +508,6 @@
             "headline": "Solitaire is having a moment",
             "why_it_matters": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it…",
             "signal": "Opportunity"
-          },
-          {
-            "headline": "A great new app for saving almost anything",
-            "why_it_matters": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.…",
-            "signal": "Opportunity"
           }
         ],
         "future_outlook": {
@@ -522,10 +522,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "Brooklyn art space faces backlash after hosting Palantir holiday party",
             "Yo, one of the most pointless apps ever, is back",
             "Fortnite launches its ‘next era’ with a new way to play",
-            "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-            "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google"
+            "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
           ],
           "confidence": "Medium"
         },
@@ -535,12 +535,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's mixed news headlines",
-          "latest news summary yo,",
+          "today's positive news headlines",
+          "latest news summary brooklyn",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Technology: Yo, one of the most pointless apps ever, is back\n\nTechnology Sentiment: Mixed (+0.24)\n\nRead the full breakdown: https://tldrnews.info\n\n#Great #Almost #Anthropic #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Technology: Brooklyn art space faces backlash after hosting Palantir holiday party\n\nTechnology Sentiment: Positive (+0.32)\n\nRead the full breakdown: https://tldrnews.info\n\n#Anthropic #Apps #Backlash #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "sports": {
       "key": "sports",
