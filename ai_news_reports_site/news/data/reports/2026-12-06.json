@@ -1,17 +1,11 @@
 {
   "date": "2026-12-06",
-  "generated_at_utc": "2026-12-06T21:35:15Z",
+  "generated_at_utc": "2026-12-07T04:09:29Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
-    "strike",
-    "season",
-    "president",
-    "power",
-    "nearly",
-    "leader",
-    "hopeful",
-    "holiday"
+    "trump",
+    "hopeful"
   ],
   "categories": {
     "world": {
@@ -23,23 +17,37 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.1773,
+        "score": 0.0883,
         "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.296, dampened ×0.6 → -0.1773). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.147, dampened ×0.6 → +0.0883). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
-          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 06 Dec 2026 10:51:18 GMT",
-          "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 01:32:32 GMT",
+          "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
           "source": "BBC News"
         },
         {
-          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 06 Dec 2026 18:02:44 GMT",
-          "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 00:45:21 GMT",
+          "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+          "source": "BBC News"
+        },
+        {
+          "title": "One year on from Bondi Beach shooting, Australia remembers",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 13:04:25 GMT",
+          "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+          "source": "BBC News"
+        },
+        {
+          "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 03:47:59 GMT",
+          "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
           "source": "BBC News"
         },
         {
@@ -50,13 +58,6 @@
           "source": "BBC News"
         },
         {
-          "title": "Hamas military chief killed in overnight Gaza strike",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 06 Dec 2026 12:17:02 GMT",
-          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-          "source": "BBC News"
-        },
-        {
           "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
           "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
           "published": "Sun, 06 Dec 2026 16:45:42 GMT",
@@ -64,10 +65,24 @@
           "source": "BBC News"
         },
         {
+          "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 01:35:32 GMT",
+          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+          "source": "BBC News"
+        },
+        {
           "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
           "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
           "published": "Sun, 06 Dec 2026 17:18:09 GMT",
-          "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+          "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 18:02:44 GMT",
+          "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
           "source": "BBC News"
         },
         {
@@ -85,84 +100,63 @@
           "source": "BBC News"
         },
         {
-          "title": "Chicago Med star Marlyne Barrett dies aged 48",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 06 Dec 2026 12:09:52 GMT",
-          "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-          "source": "BBC News"
-        },
-        {
           "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
           "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
           "published": "Sun, 06 Dec 2026 14:08:35 GMT",
           "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
           "source": "BBC News"
-        },
-        {
-          "title": "Surfer dies in shark attack in eastern Australia",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 06 Dec 2026 13:24:41 GMT",
-          "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 06 Dec 2026 03:21:21 GMT",
-          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-          "source": "BBC News"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Crowds gather on Bondi Beach to mark anniversary of mass shooting.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.177). Top story: Crowds gather on Bondi Beach to mark anniversary of mass shooting.",
+        "key_takeaway": "Eisenkot says he's ready to form Israeli government.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (0.088). Top story: Eisenkot says he's ready to form Israeli government.",
         "key_themes": [
-          "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-          "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "New Yorkers march to honour immigrant chef killed in subway attack",
-          "Hamas military chief killed in overnight Gaza strike",
-          "Iran says women can ride motorcycles - but only if they wear a hijab"
+          "Eisenkot says he's ready to form Israeli government",
+          "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "One year on from Bondi Beach shooting, Australia remembers",
+          "New 23-hour-a-day Wall Street trading kicks off in Asia",
+          "New Yorkers march to honour immigrant chef killed in subway attack"
         ],
         "notable_headlines": [
           {
-            "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-            "why_it_matters": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-            "signal": "Risk"
+            "headline": "Eisenkot says he's ready to form Israeli government",
+            "why_it_matters": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+            "signal": "Unclear"
           },
           {
-            "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-            "why_it_matters": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-            "signal": "Risk"
+            "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+            "why_it_matters": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "One year on from Bondi Beach shooting, Australia remembers",
+            "why_it_matters": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+            "why_it_matters": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+            "signal": "Unclear"
           },
           {
             "headline": "New Yorkers march to honour immigrant chef killed in subway attack",
             "why_it_matters": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "Hamas military chief killed in overnight Gaza strike",
-            "why_it_matters": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-            "signal": "Risk"
+            "signal": "Unclear"
           },
           {
             "headline": "Iran says women can ride motorcycles - but only if they wear a hijab",
             "why_it_matters": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-            "signal": "Risk"
+            "signal": "Unclear"
+          },
+          {
+            "headline": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+            "why_it_matters": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+            "signal": "Unclear"
           },
           {
             "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-            "why_it_matters": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "Gambian president wins third term in tight election",
-            "why_it_matters": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "Dozens killed in attacks in Nigerian plateau, local group says",
-            "why_it_matters": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-            "signal": "Risk"
+            "why_it_matters": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+            "signal": "Unclear"
           }
         ],
         "future_outlook": {
@@ -177,10 +171,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
-            "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-            "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-            "New Yorkers march to honour immigrant chef killed in subway attack",
-            "Hamas military chief killed in overnight Gaza strike"
+            "Eisenkot says he's ready to form Israeli government",
+            "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+            "One year on from Bondi Beach shooting, Australia remembers",
+            "New 23-hour-a-day Wall Street trading kicks off in Asia"
           ],
           "confidence": "Medium"
         },
@@ -191,11 +185,11 @@
         ],
         "related_topics": [
           "today's mixed news headlines",
-          "latest news summary crowds",
+          "latest news summary eisenkot",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: Crowds gather on Bondi Beach to mark anniversary of mass shooting\n\nWorld Sentiment: Mixed (-0.18)\n\nRead the full breakdown: https://tldrnews.info\n\n#Killed #2028 #Anniversary #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: Eisenkot says he's ready to form Israeli government\n\nWorld Sentiment: Mixed (+0.09)\n\nRead the full breakdown: https://tldrnews.info\n\n#Hopeful #They #23houraday #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
@@ -389,11 +383,18 @@
         "feed_url": "https://www.theverge.com/rss/index.xml"
       },
       "sentiment": {
-        "score": 0.1146,
+        "score": 0.0679,
         "label": "Mixed",
-        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.191, dampened ×0.6 → +0.1146). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.113, dampened ×0.6 → +0.0679). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
+        {
+          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+          "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+          "published": "2026-12-06T20:05:21-05:00",
+          "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups [&#8230;]",
+          "source": "The Verge"
+        },
         {
           "title": "Apple could build an App Store for AI agents",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
@@ -456,65 +457,58 @@
           "published": "2026-12-05T14:49:32-05:00",
           "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
           "source": "The Verge"
-        },
-        {
-          "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-          "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-          "published": "2026-12-05T11:00:00-05:00",
-          "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching [&#8230;]",
-          "source": "The Verge"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Apple could build an App Store for AI agents.",
-        "summary": "10 headlines were curated for this category. Overall sentiment is mixed (0.115). Top story: Apple could build an App Store for AI agents.",
+        "key_takeaway": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects.",
+        "summary": "10 headlines were curated for this category. Overall sentiment is mixed (0.068). Top story: Trump reportedly used TikTok settlement to fund DC arch and ballroom projects.",
         "key_themes": [
+          "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
           "Apple could build an App Store for AI agents",
           "The uncredited father of the CD has died",
           "YouTube is demonetizing AI music",
-          "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-          "There are too many yearly app recaps"
+          "Framework’s Laptop 12 is still flawed but it’s more fun with Linux"
         ],
         "notable_headlines": [
           {
+            "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+            "why_it_matters": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times n…",
+            "signal": "Unclear"
+          },
+          {
             "headline": "Apple could build an App Store for AI agents",
             "why_it_matters": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t…",
-            "signal": "Opportunity"
+            "signal": "Unclear"
           },
           {
             "headline": "The uncredited father of the CD has died",
             "why_it_matters": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally…",
-            "signal": "Opportunity"
+            "signal": "Unclear"
           },
           {
             "headline": "YouTube is demonetizing AI music",
             "why_it_matters": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools…",
-            "signal": "Opportunity"
+            "signal": "Unclear"
           },
           {
             "headline": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
             "why_it_matters": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still …",
-            "signal": "Opportunity"
+            "signal": "Unclear"
           },
           {
             "headline": "There are too many yearly app recaps",
             "why_it_matters": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepb…",
-            "signal": "Opportunity"
+            "signal": "Unclear"
           },
           {
             "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
             "why_it_matters": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…",
-            "signal": "Opportunity"
+            "signal": "Unclear"
           },
           {
             "headline": "Yo, one of the most pointless apps ever, is back",
             "why_it_matters": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac…",
-            "signal": "Opportunity"
-          },
-          {
-            "headline": "Fortnite launches its ‘next era’ with a new way to play",
-            "why_it_matters": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had…",
-            "signal": "Opportunity"
+            "signal": "Unclear"
           }
         ],
         "future_outlook": {
@@ -529,10 +523,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
             "Apple could build an App Store for AI agents",
             "The uncredited father of the CD has died",
-            "YouTube is demonetizing AI music",
-            "Framework’s Laptop 12 is still flawed but it’s more fun with Linux"
+            "YouTube is demonetizing AI music"
           ],
           "confidence": "Medium"
         },
@@ -543,11 +537,11 @@
         ],
         "related_topics": [
           "today's mixed news headlines",
-          "latest news summary apple",
+          "latest news summary trump",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Technology: Apple could build an App Store for AI agents\n\nTechnology Sentiment: Mixed (+0.11)\n\nRead the full breakdown: https://tldrnews.info\n\n#Agents #Apple #Apps #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Technology: Trump reportedly used TikTok settlement to fund DC arch and ballroom projects\n\nTechnology Sentiment: Mixed (+0.07)\n\nRead the full breakdown: https://tldrnews.info\n\n#Agents #Apple #Apps #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "sports": {
       "key": "sports",
