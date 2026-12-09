@@ -1,0 +1,914 @@
+{
+  "date": "2026-12-09",
+  "generated_at_utc": "2026-12-09T07:36:32Z",
+  "timezone": "America/Denver",
+  "model": "gpt-4o-mini",
+  "trending_topics": [
+    "power",
+    "state",
+    "linked"
+  ],
+  "categories": {
+    "world": {
+      "key": "world",
+      "title": "World",
+      "source": {
+        "site_name": "BBC News",
+        "site_url": "https://www.bbc.com/news",
+        "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+      },
+      "sentiment": {
+        "score": 0.0327,
+        "label": "Neutral",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.055, dampened ×0.6 → +0.0327). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+      },
+      "items": [
+        {
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 16:56:50 GMT",
+          "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 19:15:56 GMT",
+          "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 17:18:43 GMT",
+          "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+          "source": "BBC News"
+        },
+        {
+          "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 15:16:32 GMT",
+          "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 02:54:35 GMT",
+          "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+          "source": "BBC News"
+        },
+        {
+          "title": "North Koreans told to use app to donate for warships",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 04:19:33 GMT",
+          "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 16:42:33 GMT",
+          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Two years after Assad, optimism gives way to realism in Syria",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 05:53:15 GMT",
+          "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 12:18:11 GMT",
+          "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 21:42:06 GMT",
+          "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+          "source": "BBC News"
+        }
+      ],
+      "ai_report": {
+        "key_takeaway": "World on borrowed time with AI safety, Microsoft warns.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is neutral (0.033). Top story: World on borrowed time with AI safety, Microsoft warns.",
+        "key_themes": [
+          "World on borrowed time with AI safety, Microsoft warns",
+          "Far right takes power in German state for first time since World War Two",
+          "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "Estonia questions whether Nato ready to fend off Russian threat by 2030"
+        ],
+        "notable_headlines": [
+          {
+            "headline": "World on borrowed time with AI safety, Microsoft warns",
+            "why_it_matters": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "Far right takes power in German state for first time since World War Two",
+            "why_it_matters": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+            "why_it_matters": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "Batman and Daredevil comic book author Frank Miller dies at 69",
+            "why_it_matters": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+            "why_it_matters": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+            "why_it_matters": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+            "why_it_matters": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "North Koreans told to use app to donate for warships",
+            "why_it_matters": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+            "signal": "Unclear"
+          }
+        ],
+        "future_outlook": {
+          "next_24_72_hours": [
+            "Track updates to the leading stories listed above.",
+            "Watch for clarifications or official responses in follow-up coverage.",
+            "Expect sentiment to move as new details emerge."
+          ],
+          "next_1_4_weeks": [
+            "Some stories may transition from breaking news to policy or market impact.",
+            "Recurring themes in the feed will indicate sustained momentum.",
+            "Cross-category spillover effects may become clearer with additional reporting."
+          ],
+          "watch_list": [
+            "World on borrowed time with AI safety, Microsoft warns",
+            "Far right takes power in German state for first time since World War Two",
+            "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+            "Batman and Daredevil comic book author Frank Miller dies at 69"
+          ],
+          "confidence": "Medium"
+        },
+        "caveats": [
+          "This fallback report is generated from RSS headlines and summaries only.",
+          "Verify key details by opening the source links in the headlines list.",
+          "OpenAI generation failed (RateLimitError). Used deterministic fallback."
+        ],
+        "related_topics": [
+          "today's neutral news headlines",
+          "latest news summary world",
+          "daily news briefing and analysis"
+        ]
+      },
+      "tweet_text": "World: World on borrowed time with AI safety, Microsoft warns\n\nWorld Sentiment: Neutral (+0.03)\n\nRead the full breakdown: https://tldrnews.info\n\n#Time #World #2028 #WorldNews #BreakingNews #News #Headlines #Trending"
+    },
+    "business": {
+      "key": "business",
+      "title": "Business",
+      "source": {
+        "site_name": "The Guardian",
+        "site_url": "https://www.theguardian.com/business",
+        "feed_url": "https://www.theguardian.com/business/rss"
+      },
+      "sentiment": {
+        "score": 0.1216,
+        "label": "Mixed",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.203, dampened ×0.6 → +0.1216). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+      },
+      "items": [
+        {
+          "title": "Americans split on whether their quality of life will improve under new Congress, poll finds",
+          "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
+          "published": "Tue, 08 Dec 2026 11:00:48 GMT",
+          "summary": "<p><strong>Exclusive:</strong> People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found</p><p>The majority of Americans, across party lines, are united in their hope that the new Congress will address affordability and government corruption, but nearly half of those surveyed in a new poll said they were not confident that the change in leadership would make a difference in their quality of life.</p><p>The new Harris poll, condu",
+          "source": "The Guardian"
+        },
+        {
+          "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+          "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+          "published": "Tue, 08 Dec 2026 12:00:31 GMT",
+          "summary": "<p>Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>Nestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the biggest food company in the world.",
+          "source": "The Guardian"
+        },
+        {
+          "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+          "published": "Tue, 08 Dec 2026 14:52:05 GMT",
+          "summary": "<p>Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’</p><p>The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.</p><p>The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and dive",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+          "published": "Mon, 07 Dec 2026 18:08:42 GMT",
+          "summary": "<p>Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’</p><p>The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies.</p><p>In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported.</p> <a href=\"https://www.theguardian.",
+          "source": "The Guardian"
+        },
+        {
+          "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+          "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+          "published": "Mon, 07 Dec 2026 14:36:36 GMT",
+          "summary": "<p>Times Company says platform to log and review films will remain free to access with paid subscription models</p><p>The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts, for $330m, the companies <a href=\"https://investors.nytco.com/news-and-events/press-releases/#data-item=The-New-York-Times-Company-to-Acquire-Letterboxd&amp;data-year=2026\">announced</a> on Monday.</p><p>Founded in 2011, Letterboxd, which allows users t",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+          "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+          "published": "Mon, 07 Dec 2026 11:00:23 GMT",
+          "summary": "<p>Young people ‘still connecting’ despite tightening budgets as more choose low-cost dates over high-end extravagance</p><p>A walk through the park instead of a trip to a winery, drinks from the corner store instead of lavish meals, crafts handmade at home instead of new gifts. Courtship in the time of high inflation looks a lot different from what it used to, and those in gen Z are feeling the difference.</p><p>With high inflation eroding young people’s wages, financial anxieties have reshaped",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+          "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+          "published": "Sun, 06 Dec 2026 14:39:33 GMT",
+          "summary": "<p>Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX</p><p>The ringing of the opening and closing bell has marked the start and end of trading on Wall Street <a href=\"https://www.nyse.com/history-of-nyse\">for more than 100 years</a>. But those chimes will become less significant as the US stock market embraces round-the-clock trading.</p><p>From Sunday night, trading in US equities is being expanded to 23 hours a day, five days a week.",
+          "source": "The Guardian"
+        },
+        {
+          "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+          "published": "Sat, 05 Dec 2026 10:00:24 GMT",
+          "summary": "<p>Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions </p><p>He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang <a href=\"https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html\">made a surprise appearance</a> this week at an Nvidia conference in Washington, he was sporting blue cotton Christian Dior and an",
+          "source": "The Guardian"
+        },
+        {
+          "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+          "published": "Fri, 04 Dec 2026 13:41:07 GMT",
+          "summary": "<p>Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs</p><p>The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the <a href=\"https://www.theguardian.com/business/usemployment\">unemployment rate</a> ticked down slightly to 4.0%, according to new data published on Friday.</p><p>The labor department also revised down employment figures from the past two months by a combined 78,000 fewer jobs th",
+          "source": "The Guardian"
+        },
+        {
+          "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+          "published": "Sat, 05 Dec 2026 12:00:26 GMT",
+          "summary": "<p>Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers</p><p>As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the Trump administration on imports.</p><p>Lynn Potyen, owner of The GameBoard, a specialty tabletop game store in Sheboygan, Wisconsin, said the 18 months since the first tariffs were enacted in April 2025 had been “a",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Why unhappy US consumers are spending $17.5m every minute",
+          "url": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
+          "published": "Fri, 04 Dec 2026 11:00:42 GMT",
+          "summary": "<p>The psychology of money and spending is complicated, so the reason for the gap is complex</p><p>Americans have never felt worse about the economy, but that hasn’t stopped a rush of spending this holiday season.</p><p>Consumer sentiment, as measured by the University of Michigan’s consumer survey, has reached its lowest levels since it was first measured in the 1960s. Consumers say they are particularly down about inflation. Gas prices have been $0.50 to $1 higher than they were a year ago, an",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Bari Weiss radically overhauled 60 Minutes. So far, it hasn’t moved the needle with viewers",
+          "url": "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
+          "published": "Wed, 02 Dec 2026 12:00:30 GMT",
+          "summary": "<p>The first 10 episodes of the show were down 15% in total average viewership from last season, but executive producer Nick Bilton says he’s not worried</p><p>When Nick Bilton, a journalist best known for writing about technology, surprised the media industry by taking over as executive producer of 60 Minutes in May, <a href=\"https://x.com/nickbilton/status/2060028458793615646?lang=en\">he told staffers in a memo</a> that he had a “notebook full of ideas” meant to help bring the top-rated show i",
+          "source": "The Guardian"
+        }
+      ],
+      "ai_report": {
+        "key_takeaway": "Americans split on whether their quality of life will improve under new Congress, poll finds.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (0.122). Top story: Americans split on whether their quality of life will improve under new Congress, poll finds.",
+        "key_themes": [
+          "Americans split on whether their quality of life will improve under new Congress, poll finds",
+          "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+          "New York Times sues Elon Musk’s AI company for copyright infringement",
+          "Elon Musk’s Tesla and SpaceX end merger talks",
+          "New York Times agrees to acquire film platform Letterboxd for $330m"
+        ],
+        "notable_headlines": [
+          {
+            "headline": "Americans split on whether their quality of life will improve under new Congress, poll finds",
+            "why_it_matters": "<p><strong>Exclusive:</strong> People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found</p><p>The majority of Americans, across party lines, are united…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+            "why_it_matters": "<p>Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
+            "why_it_matters": "<p>Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’</p><p>The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions …",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Elon Musk’s Tesla and SpaceX end merger talks",
+            "why_it_matters": "<p>Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’</p><p>The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega …",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "New York Times agrees to acquire film platform Letterboxd for $330m",
+            "why_it_matters": "<p>Times Company says platform to log and review films will remain free to access with paid subscription models</p><p>The New York Times company has entered into an agreement to acquire Letterboxd, the popular social net…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+            "why_it_matters": "<p>Young people ‘still connecting’ despite tightening budgets as more choose low-cost dates over high-end extravagance</p><p>A walk through the park instead of a trip to a winery, drinks from the corner store instead of …",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+            "why_it_matters": "<p>Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX</p><p>The ringing of the opening and closing bell has marked the start and end of trading on Wall Street <a…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+            "why_it_matters": "<p>Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions </p><p>He had lost his black leather jacket but none of his swagger. When the …",
+            "signal": "Opportunity"
+          }
+        ],
+        "future_outlook": {
+          "next_24_72_hours": [
+            "Track updates to the leading stories listed above.",
+            "Watch for clarifications or official responses in follow-up coverage.",
+            "Expect sentiment to move as new details emerge."
+          ],
+          "next_1_4_weeks": [
+            "Some stories may transition from breaking news to policy or market impact.",
+            "Recurring themes in the feed will indicate sustained momentum.",
+            "Cross-category spillover effects may become clearer with additional reporting."
+          ],
+          "watch_list": [
+            "Americans split on whether their quality of life will improve under new Congress, poll finds",
+            "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+            "New York Times sues Elon Musk’s AI company for copyright infringement",
+            "Elon Musk’s Tesla and SpaceX end merger talks"
+          ],
+          "confidence": "Medium"
+        },
+        "caveats": [
+          "This fallback report is generated from RSS headlines and summaries only.",
+          "Verify key details by opening the source links in the headlines list.",
+          "OpenAI generation failed (RateLimitError). Used deterministic fallback."
+        ],
+        "related_topics": [
+          "today's mixed news headlines",
+          "latest news summary americans",
+          "daily news briefing and analysis"
+        ]
+      },
+      "tweet_text": "Business: Americans split on whether their quality of life will improve under new Congress, poll finds\n\nBusiness Sentiment: Mixed (+0.12)\n\nRead the full breakdown: https://tldrnews.info\n\n#Elon #Musks #Times #Business #BreakingNews #News #WorldNews #Headlines #Trending"
+    },
+    "technology": {
+      "key": "technology",
+      "title": "Technology",
+      "source": {
+        "site_name": "The Verge",
+        "site_url": "https://www.theverge.com",
+        "feed_url": "https://www.theverge.com/rss/index.xml"
+      },
+      "sentiment": {
+        "score": 0.1288,
+        "label": "Mixed",
+        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.215, dampened ×0.6 → +0.1288). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+      },
+      "items": [
+        {
+          "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+          "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+          "published": "2026-12-08T17:37:20-05:00",
+          "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "published": "2026-12-08T16:31:00-05:00",
+          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "Apple’s robot HomeView may launch next year",
+          "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+          "published": "2026-12-08T16:25:51-05:00",
+          "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "Brand-new PS5 games can ship on disc in 2028",
+          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+          "published": "2026-12-08T15:34:50-05:00",
+          "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+          "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+          "published": "2026-12-08T15:31:25-05:00",
+          "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "published": "2026-12-08T14:40:46-05:00",
+          "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+          "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+          "published": "2026-12-08T14:23:46-05:00",
+          "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "A data center trade group set new standards for companies",
+          "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+          "published": "2026-12-08T13:46:52-05:00",
+          "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "published": "2026-12-08T13:21:20-05:00",
+          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+          "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+          "published": "2026-12-08T13:14:38-05:00",
+          "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung [&#8230;]",
+          "source": "The Verge"
+        }
+      ],
+      "ai_report": {
+        "key_takeaway": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube.",
+        "summary": "10 headlines were curated for this category. Overall sentiment is mixed (0.129). Top story: Skydance&#8217;s co-CEO thinks it could be as big as YouTube.",
+        "key_themes": [
+          "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+          "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "Apple’s robot HomeView may launch next year",
+          "Brand-new PS5 games can ship on disc in 2028",
+          "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case"
+        ],
+        "notable_headlines": [
+          {
+            "headline": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+            "why_it_matters": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+            "why_it_matters": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Apple’s robot HomeView may launch next year",
+            "why_it_matters": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available H…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Brand-new PS5 games can ship on disc in 2028",
+            "why_it_matters": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, …",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+            "why_it_matters": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a ver…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+            "why_it_matters": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated in…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Vampire Survivors is joining Netflix’s TV games lineup",
+            "why_it_matters": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includ…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "A data center trade group set new standards for companies",
+            "why_it_matters": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The c…",
+            "signal": "Opportunity"
+          }
+        ],
+        "future_outlook": {
+          "next_24_72_hours": [
+            "Track updates to the leading stories listed above.",
+            "Watch for clarifications or official responses in follow-up coverage.",
+            "Expect sentiment to move as new details emerge."
+          ],
+          "next_1_4_weeks": [
+            "Some stories may transition from breaking news to policy or market impact.",
+            "Recurring themes in the feed will indicate sustained momentum.",
+            "Cross-category spillover effects may become clearer with additional reporting."
+          ],
+          "watch_list": [
+            "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+            "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+            "Apple’s robot HomeView may launch next year",
+            "Brand-new PS5 games can ship on disc in 2028"
+          ],
+          "confidence": "Medium"
+        },
+        "caveats": [
+          "This fallback report is generated from RSS headlines and summaries only.",
+          "Verify key details by opening the source links in the headlines list.",
+          "OpenAI generation failed (RateLimitError). Used deterministic fallback."
+        ],
+        "related_topics": [
+          "today's mixed news headlines",
+          "latest news summary skydance&#8217;s",
+          "daily news briefing and analysis"
+        ]
+      },
+      "tweet_text": "Technology: Skydance&#8217;s co-CEO thinks it could be as big as YouTube\n\nTechnology Sentiment: Mixed (+0.13)\n\nRead the full breakdown: https://tldrnews.info\n\n#Games #2028 #Alleged #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
+    },
+    "sports": {
+      "key": "sports",
+      "title": "Sports",
+      "source": {
+        "site_name": "ESPN",
+        "site_url": "https://www.espn.com",
+        "feed_url": "https://www.espn.com/espn/rss/news"
+      },
+      "sentiment": {
+        "score": 0.1368,
+        "label": "Mixed",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.228, dampened ×0.6 → +0.1368). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+      },
+      "items": [
+        {
+          "title": "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
+          "url": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
+          "published": "Tue, 8 Dec 2026 01:28:47 EST",
+          "summary": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
+          "source": "ESPN"
+        },
+        {
+          "title": "Colorado State releases documents tied to coach Mora, AD Weber firings",
+          "url": "https://www.espn.com/college-football/story/_/id/50721178/colorado-state-releases-documents-tied-mora-weber-firings",
+          "published": "Tue, 8 Dec 2026 07:17:45 EST",
+          "summary": "Colorado State released multiple documents, emails, letters, video and an audio recording late Monday night pertaining to the firings of football coach Jim Mora and athletic director John Weber.",
+          "source": "ESPN"
+        },
+        {
+          "title": "After 36-10 loss, Jones adamant Cowboys won't make coaching change in season",
+          "url": "https://www.espn.com/nfl/story/_/id/50720240/jones-adamant-cowboys-make-coaching-change-season",
+          "published": "Tue, 8 Dec 2026 07:17:45 EST",
+          "summary": "Fresh off Monday's 36-10 loss to the Seattle Seahawks that dropped Brian Schottenheimer 's record to 12-18-1, Dallas Cowboys owner and general manager Jerry Jones defiantly told reporters that he would not make a coaching change with four games remaining.",
+          "source": "ESPN"
+        },
+        {
+          "title": "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B",
+          "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
+          "published": "Tue, 8 Dec 2026 07:17:45 EST",
+          "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
+          "source": "ESPN"
+        },
+        {
+          "title": "Sources: Buss family set to sell remaining Lakers stake, with Kushner as governor",
+          "url": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger",
+          "published": "Tue, 8 Dec 2026 07:17:45 EST",
+          "summary": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN, with Kushner becoming the team's new governor and controlling owner after the NBA formalizes the transaction.",
+          "source": "ESPN"
+        },
+        {
+          "title": "After postgame hug with Poole, Draymond admits 'I was the immature one' in situation",
+          "url": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one",
+          "published": "Tue, 8 Dec 2026 07:17:45 EST",
+          "summary": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole during a 2022 practice.",
+          "source": "ESPN"
+        },
+        {
+          "title": "Ohio State WR Smith joined by QBs Dampier, Lopez and Mensah as Heisman finalists",
+          "url": "https://www.espn.com/college-football/story/_/id/50717795/heisman-finalists-jeremiah-smith-dampier-lopez-mensah",
+          "published": "Tue, 8 Dec 2026 07:17:46 EST",
+          "summary": "Jeremiah Smith, the favorite to win the trophy, was officially named a finalist along with Utah's Devon Dampier, Wake's Gio Lopez and Miami's Darian Mensah.",
+          "source": "ESPN"
+        },
+        {
+          "title": "Barnes carries Raptors with 54 in win, tying franchise mark",
+          "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win",
+          "published": "Tue, 8 Dec 2026 07:17:46 EST",
+          "summary": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
+          "source": "ESPN"
+        },
+        {
+          "title": "'Something special': Surging Devils tie club record with 9 goals in rout of Rangers",
+          "url": "https://www.espn.com/nhl/story/_/id/50719997/devils-tie-franchise-record-goals-9-2-rout-rangers",
+          "published": "Tue, 8 Dec 2026 07:17:45 EST",
+          "summary": "Luke Evangelista had a goal and five assists, becoming the first NHL player this season with a six-point game, and the New Jersey Devils matched a single-game club record for goals in a 9-2 rout of the New York Rangers on Monday at Madison Square Garden.",
+          "source": "ESPN"
+        },
+        {
+          "title": "🍼 Breanna Stewart, Marta Xargay announce births of son, daughter",
+          "url": "https://www.espn.com/wnba/story/_/id/50715949/new-york-liberty-breanna-stewart-marta-xargay-newborns",
+          "published": "Tue, 8 Dec 2026 07:17:46 EST",
+          "summary": "The couple, who already have two children, recently welcomed Liam and Esme into the world.",
+          "source": "ESPN"
+        },
+        {
+          "title": "Seven things Solak thinks: Do Chargers risk losing Justin Herbert? Should Dak Prescott request a trade?",
+          "url": "https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
+          "published": "Tue, 8 Dec 2026 08:42:25 EST",
+          "summary": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
+          "source": "ESPN"
+        },
+        {
+          "title": "Power Rankings: Best and worst teams after 13 weeks, plus X factors for the final stretch",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
+          "published": "Tue, 8 Dec 2026 08:42:25 EST",
+          "summary": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and more.",
+          "source": "ESPN"
+        }
+      ],
+      "ai_report": {
+        "key_takeaway": "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (0.137). Top story: Seahawks' offense bounces back and defense comes up big against Cowboys on MNF.",
+        "key_themes": [
+          "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
+          "Colorado State releases documents tied to coach Mora, AD Weber firings",
+          "After 36-10 loss, Jones adamant Cowboys won't make coaching change in season",
+          "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B",
+          "Sources: Buss family set to sell remaining Lakers stake, with Kushner as governor"
+        ],
+        "notable_headlines": [
+          {
+            "headline": "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
+            "why_it_matters": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Colorado State releases documents tied to coach Mora, AD Weber firings",
+            "why_it_matters": "Colorado State released multiple documents, emails, letters, video and an audio recording late Monday night pertaining to the firings of football coach Jim Mora and athletic director John Weber.",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "After 36-10 loss, Jones adamant Cowboys won't make coaching change in season",
+            "why_it_matters": "Fresh off Monday's 36-10 loss to the Seattle Seahawks that dropped Brian Schottenheimer 's record to 12-18-1, Dallas Cowboys owner and general manager Jerry Jones defiantly told reporters that he would not make a coachin…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B",
+            "why_it_matters": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Sources: Buss family set to sell remaining Lakers stake, with Kushner as governor",
+            "why_it_matters": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN, with Kushner becoming the team's new governor and controlling owner after the NBA form…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "After postgame hug with Poole, Draymond admits 'I was the immature one' in situation",
+            "why_it_matters": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Ohio State WR Smith joined by QBs Dampier, Lopez and Mensah as Heisman finalists",
+            "why_it_matters": "Jeremiah Smith, the favorite to win the trophy, was officially named a finalist along with Utah's Devon Dampier, Wake's Gio Lopez and Miami's Darian Mensah.",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Barnes carries Raptors with 54 in win, tying franchise mark",
+            "why_it_matters": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
+            "signal": "Opportunity"
+          }
+        ],
+        "future_outlook": {
+          "next_24_72_hours": [
+            "Track updates to the leading stories listed above.",
+            "Watch for clarifications or official responses in follow-up coverage.",
+            "Expect sentiment to move as new details emerge."
+          ],
+          "next_1_4_weeks": [
+            "Some stories may transition from breaking news to policy or market impact.",
+            "Recurring themes in the feed will indicate sustained momentum.",
+            "Cross-category spillover effects may become clearer with additional reporting."
+          ],
+          "watch_list": [
+            "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
+            "Colorado State releases documents tied to coach Mora, AD Weber firings",
+            "After 36-10 loss, Jones adamant Cowboys won't make coaching change in season",
+            "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B"
+          ],
+          "confidence": "Medium"
+        },
+        "caveats": [
+          "This fallback report is generated from RSS headlines and summaries only.",
+          "Verify key details by opening the source links in the headlines list.",
+          "OpenAI generation failed (RateLimitError). Used deterministic fallback."
+        ],
+        "related_topics": [
+          "today's mixed news headlines",
+          "latest news summary seahawks'",
+          "daily news briefing and analysis"
+        ]
+      },
+      "tweet_text": "Sports: Seahawks' offense bounces back and defense comes up big against Cowboys on MNF\n\nSports Sentiment: Mixed (+0.14)\n\nRead the full breakdown: https://tldrnews.info\n\n#Cowboys #Sources #State #Sports #BreakingNews #News #WorldNews #Headlines #Trending"
+    },
+    "science": {
+      "key": "science",
+      "title": "Science",
+      "source": {
+        "site_name": "ScienceDaily",
+        "site_url": "https://www.sciencedaily.com",
+        "feed_url": "https://www.sciencedaily.com/rss/top/science.xml"
+      },
+      "sentiment": {
+        "score": 0.2061,
+        "label": "Mixed",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.343, dampened ×0.6 → +0.2061). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+      },
+      "items": [
+        {
+          "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+          "published": "Tue, 08 Dec 2026 23:22:14 EST",
+          "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechanisms.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+          "published": "Tue, 08 Dec 2026 21:50:20 EST",
+          "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam. The findings expose unexpected limits to what quantum physics can achieve.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+          "published": "Mon, 07 Dec 2026 22:20:21 EST",
+          "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Saturn’s icy moon may be making alien life easier to find",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+          "published": "Tue, 08 Dec 2026 08:42:23 EST",
+          "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+          "published": "Mon, 07 Dec 2026 19:42:14 EST",
+          "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a human hair. The achievement pushes the boundaries of quantum physics and could help scientists finally determine whether gravity obeys quantum rules.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+          "published": "Mon, 07 Dec 2026 19:25:16 EST",
+          "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+          "published": "Tue, 08 Dec 2026 22:53:33 EST",
+          "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Popular sweeteners may have hidden effects that last for generations",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+          "published": "Mon, 07 Dec 2026 23:37:14 EST",
+          "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about its long-term safety in humans.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+          "published": "Sun, 06 Dec 2026 12:27:17 EST",
+          "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+          "published": "Fri, 04 Dec 2026 13:28:02 EST",
+          "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Stretching diamonds unlocks a hidden quantum power",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+          "published": "Mon, 07 Dec 2026 04:43:30 EST",
+          "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Your brain has a hidden filter that helps decide which memories to keep",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+          "published": "Tue, 08 Dec 2026 08:25:08 EST",
+          "summary": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
+          "source": "ScienceDaily"
+        }
+      ],
+      "ai_report": {
+        "key_takeaway": "Man starts seeing his cat’s eyes on human faces after brain surgery.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (0.206). Top story: Man starts seeing his cat’s eyes on human faces after brain surgery.",
+        "key_themes": [
+          "Man starts seeing his cat’s eyes on human faces after brain surgery",
+          "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+          "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+          "Saturn’s icy moon may be making alien life easier to find",
+          "MIT physicists push a surprisingly large object to the brink of the quantum world"
+        ],
+        "notable_headlines": [
+          {
+            "headline": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+            "why_it_matters": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+            "why_it_matters": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+            "why_it_matters": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds whi…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Saturn’s icy moon may be making alien life easier to find",
+            "why_it_matters": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that …",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+            "why_it_matters": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the o…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Four tiny molecular changes reveal a new way to rewire living cells",
+            "why_it_matters": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cel…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+            "why_it_matters": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stag…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Popular sweeteners may have hidden effects that last for generations",
+            "why_it_matters": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linke…",
+            "signal": "Opportunity"
+          }
+        ],
+        "future_outlook": {
+          "next_24_72_hours": [
+            "Track updates to the leading stories listed above.",
+            "Watch for clarifications or official responses in follow-up coverage.",
+            "Expect sentiment to move as new details emerge."
+          ],
+          "next_1_4_weeks": [
+            "Some stories may transition from breaking news to policy or market impact.",
+            "Recurring themes in the feed will indicate sustained momentum.",
+            "Cross-category spillover effects may become clearer with additional reporting."
+          ],
+          "watch_list": [
+            "Man starts seeing his cat’s eyes on human faces after brain surgery",
+            "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+            "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+            "Saturn’s icy moon may be making alien life easier to find"
+          ],
+          "confidence": "Medium"
+        },
+        "caveats": [
+          "This fallback report is generated from RSS headlines and summaries only.",
+          "Verify key details by opening the source links in the headlines list.",
+          "OpenAI generation failed (RateLimitError). Used deterministic fallback."
+        ],
+        "related_topics": [
+          "today's mixed news headlines",
+          "latest news summary man",
+          "daily news briefing and analysis"
+        ]
+      },
+      "tweet_text": "Science: Man starts seeing his cat’s eyes on human faces after brain surgery\n\nScience Sentiment: Mixed (+0.21)\n\nRead the full breakdown: https://tldrnews.info\n\n#Hidden #Quantum #50yearold #Science #BreakingNews #News #WorldNews #Headlines #Trending"
+    }
+  }
+}
