@@ -1,13 +1,12 @@
 {
   "date": "2026-12-08",
-  "generated_at_utc": "2026-12-08T13:50:33Z",
+  "generated_at_utc": "2026-12-09T00:27:44Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
     "power",
-    "york",
-    "times",
-    "state"
+    "state",
+    "linked"
   ],
   "categories": {
     "world": {
@@ -19,16 +18,72 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": 0.0601,
-        "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.100, dampened ×0.6 → +0.0601). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": 0.0327,
+        "label": "Neutral",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.055, dampened ×0.6 → +0.0327). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "source": "BBC News"
+        },
+        {
           "title": "Far right takes power in German state for first time since World War Two",
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 13:44:12 GMT",
-          "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+          "published": "Tue, 08 Dec 2026 16:56:50 GMT",
+          "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 19:15:56 GMT",
+          "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 17:18:43 GMT",
+          "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+          "source": "BBC News"
+        },
+        {
+          "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 15:16:32 GMT",
+          "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 19:31:06 GMT",
+          "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+          "source": "BBC News"
+        },
+        {
+          "title": "North Koreans told to use app to donate for warships",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 04:19:33 GMT",
+          "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 16:42:33 GMT",
+          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
           "source": "BBC News"
         },
         {
@@ -46,118 +101,62 @@
           "source": "BBC News"
         },
         {
-          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 10:17:17 GMT",
-          "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 13:39:51 GMT",
-          "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he would retire.",
-          "source": "BBC News"
-        },
-        {
-          "title": "North Koreans told to use app to donate for warships",
-          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 04:19:33 GMT",
-          "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 11:15:45 GMT",
-          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-          "source": "BBC News"
-        },
-        {
           "title": "Nasa publishes first images of the Universe from new space telescope",
           "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
           "published": "Mon, 07 Dec 2026 21:42:06 GMT",
           "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
           "source": "BBC News"
-        },
-        {
-          "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 08:09:19 GMT",
-          "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Indigenous deaths in custody jump to record level in Australia",
-          "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 02:28:45 GMT",
-          "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 09:21:13 GMT",
-          "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 11:35:44 GMT",
-          "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-          "source": "BBC News"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Far right takes power in German state for first time since World War Two.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (0.060). Top story: Far right takes power in German state for first time since World War Two.",
+        "key_takeaway": "World on borrowed time with AI safety, Microsoft warns.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is neutral (0.033). Top story: World on borrowed time with AI safety, Microsoft warns.",
         "key_themes": [
+          "World on borrowed time with AI safety, Microsoft warns",
           "Far right takes power in German state for first time since World War Two",
-          "Two years after Assad, optimism gives way to realism in Syria",
-          "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-          "Alexandria Ocasio-Cortez announces run for Senate in 2028"
+          "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "Estonia questions whether Nato ready to fend off Russian threat by 2030"
         ],
         "notable_headlines": [
           {
+            "headline": "World on borrowed time with AI safety, Microsoft warns",
+            "why_it_matters": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+            "signal": "Unclear"
+          },
+          {
             "headline": "Far right takes power in German state for first time since World War Two",
-            "why_it_matters": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+            "why_it_matters": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
             "signal": "Unclear"
           },
           {
-            "headline": "Two years after Assad, optimism gives way to realism in Syria",
-            "why_it_matters": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+            "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+            "why_it_matters": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
             "signal": "Unclear"
           },
           {
-            "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-            "why_it_matters": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+            "headline": "Batman and Daredevil comic book author Frank Miller dies at 69",
+            "why_it_matters": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
             "signal": "Unclear"
           },
           {
-            "headline": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-            "why_it_matters": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+            "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+            "why_it_matters": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
             "signal": "Unclear"
           },
           {
-            "headline": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
-            "why_it_matters": "The announcement comes after Senate Minority Leader Chuck Schumer announced he would retire.",
+            "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+            "why_it_matters": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+            "signal": "Unclear"
+          },
+          {
+            "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+            "why_it_matters": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
             "signal": "Unclear"
           },
           {
             "headline": "North Koreans told to use app to donate for warships",
             "why_it_matters": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-            "signal": "Unclear"
-          },
-          {
-            "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
-            "why_it_matters": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-            "signal": "Unclear"
-          },
-          {
-            "headline": "Nasa publishes first images of the Universe from new space telescope",
-            "why_it_matters": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
             "signal": "Unclear"
           }
         ],
@@ -173,10 +172,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "World on borrowed time with AI safety, Microsoft warns",
             "Far right takes power in German state for first time since World War Two",
-            "Two years after Assad, optimism gives way to realism in Syria",
-            "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-            "Nvidia made 'non-public' agreement with China, top lawyer tells Congress"
+            "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+            "Batman and Daredevil comic book author Frank Miller dies at 69"
           ],
           "confidence": "Medium"
         },
@@ -186,12 +185,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's mixed news headlines",
-          "latest news summary far",
+          "today's neutral news headlines",
+          "latest news summary world",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: Far right takes power in German state for first time since World War Two\n\nWorld Sentiment: Mixed (+0.06)\n\nRead the full breakdown: https://tldrnews.info\n\n#2028 #Agreement #Alexandria #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: World on borrowed time with AI safety, Microsoft warns\n\nWorld Sentiment: Neutral (+0.03)\n\nRead the full breakdown: https://tldrnews.info\n\n#Time #World #2028 #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
@@ -211,7 +210,7 @@
           "title": "Americans split on whether their quality of life will improve under new Congress, poll finds",
           "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
           "published": "Tue, 08 Dec 2026 11:00:48 GMT",
-          "summary": "<p><strong>Exclusive:</strong> People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found</p><p>The majority of Americans, across party lines, are united in their hope that the new Congress will address affordability and government corruption, but nearly half of those surveyed in a new poll said they are not confident that the change in leadership will make a difference in their quality of life.</p><p>The new Harris Poll, conduct",
+          "summary": "<p><strong>Exclusive:</strong> People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found</p><p>The majority of Americans, across party lines, are united in their hope that the new Congress will address affordability and government corruption, but nearly half of those surveyed in a new poll said they were not confident that the change in leadership would make a difference in their quality of life.</p><p>The new Harris poll, condu",
           "source": "The Guardian"
         },
         {
@@ -224,7 +223,7 @@
         {
           "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
           "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-          "published": "Tue, 08 Dec 2026 11:01:22 GMT",
+          "published": "Tue, 08 Dec 2026 14:52:05 GMT",
           "summary": "<p>Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’</p><p>The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.</p><p>The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and dive",
           "source": "The Guardian"
         },
@@ -385,131 +384,131 @@
         "feed_url": "https://www.theverge.com/rss/index.xml"
       },
       "sentiment": {
-        "score": 0.2527,
-        "label": "Positive",
-        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.421, dampened ×0.6 → +0.2527). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": 0.1288,
+        "label": "Mixed",
+        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.215, dampened ×0.6 → +0.1288). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
-          "title": "The Verge’s 2026 in review",
-          "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-          "published": "2026-12-08T08:35:49-05:00",
-          "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [&#8230;]",
+          "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+          "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+          "published": "2026-12-08T17:37:20-05:00",
+          "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "The year the techlash came to city council",
-          "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
-          "published": "2026-12-08T08:00:00-05:00",
-          "summary": "In town meetings across the country this year, citizens got angry - and creative. In Huntington, West Virginia, residents appeared to make enough of a ruckus in an overflow room that it shook the livestream camera. In San Diego, Darth Vader showed up to mock support for Flock surveillance cameras. At a fiscal court meeting [&#8230;]",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "published": "2026-12-08T16:31:00-05:00",
+          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Laptops in 2026 are all about the haves and the have-nots",
-          "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
-          "published": "2026-12-08T07:00:00-05:00",
-          "summary": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before. On the other hand, RAMageddon has devastated the personal computing space with steeply raised costs - asking people to pay more for [&#8230;]",
+          "title": "Apple’s robot HomeView may launch next year",
+          "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+          "published": "2026-12-08T16:25:51-05:00",
+          "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
-          "url": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
-          "published": "2026-12-08T07:00:00-05:00",
-          "summary": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents too. The alerts are designed to let parents know what's happened, provide support resources, and help teens learn to recognize the signs of potential scammers. New parent alerts will now be sent [&#8230;]",
+          "title": "Brand-new PS5 games can ship on disc in 2028",
+          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+          "published": "2026-12-08T15:34:50-05:00",
+          "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "New York Times sues SpaceX over Grok copyright infringement",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-          "published": "2026-12-08T06:35:34-05:00",
-          "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [&#8230;]",
+          "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+          "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+          "published": "2026-12-08T15:31:25-05:00",
+          "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-          "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-          "published": "2026-12-07T19:40:03-05:00",
-          "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at [&#8230;]",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "published": "2026-12-08T14:40:46-05:00",
+          "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-          "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-          "published": "2026-12-07T18:51:17-05:00",
-          "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was [&#8230;]",
+          "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+          "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+          "published": "2026-12-08T14:23:46-05:00",
+          "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-          "published": "2026-12-07T18:46:01-05:00",
-          "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A [&#8230;]",
+          "title": "A data center trade group set new standards for companies",
+          "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+          "published": "2026-12-08T13:46:52-05:00",
+          "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "The Verge’s 2026 fitness and wellness gift guide",
-          "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-          "published": "2026-12-07T17:04:32-05:00",
-          "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're [&#8230;]",
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "published": "2026-12-08T13:21:20-05:00",
+          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-          "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-          "published": "2026-12-07T16:27:55-05:00",
-          "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold [&#8230;]",
+          "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+          "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+          "published": "2026-12-08T13:14:38-05:00",
+          "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung [&#8230;]",
           "source": "The Verge"
         }
       ],
       "ai_report": {
-        "key_takeaway": "The Verge’s 2026 in review.",
-        "summary": "10 headlines were curated for this category. Overall sentiment is positive (0.253). Top story: The Verge’s 2026 in review.",
+        "key_takeaway": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube.",
+        "summary": "10 headlines were curated for this category. Overall sentiment is mixed (0.129). Top story: Skydance&#8217;s co-CEO thinks it could be as big as YouTube.",
         "key_themes": [
-          "The Verge’s 2026 in review",
-          "The year the techlash came to city council",
-          "Laptops in 2026 are all about the haves and the have-nots",
-          "Instagram will alert parents when teens interact with likely sextortion scammers",
-          "New York Times sues SpaceX over Grok copyright infringement"
+          "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+          "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "Apple’s robot HomeView may launch next year",
+          "Brand-new PS5 games can ship on disc in 2028",
+          "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case"
         ],
         "notable_headlines": [
           {
-            "headline": "The Verge’s 2026 in review",
-            "why_it_matters": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve str…",
+            "headline": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+            "why_it_matters": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can…",
             "signal": "Opportunity"
           },
           {
-            "headline": "The year the techlash came to city council",
-            "why_it_matters": "In town meetings across the country this year, citizens got angry - and creative. In Huntington, West Virginia, residents appeared to make enough of a ruckus in an overflow room that it shook the livestream camera. In Sa…",
+            "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+            "why_it_matters": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Laptops in 2026 are all about the haves and the have-nots",
-            "why_it_matters": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before. On the other hand,…",
+            "headline": "Apple’s robot HomeView may launch next year",
+            "why_it_matters": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available H…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Instagram will alert parents when teens interact with likely sextortion scammers",
-            "why_it_matters": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents too. The alerts are designed to let parents know what's happened…",
+            "headline": "Brand-new PS5 games can ship on disc in 2028",
+            "why_it_matters": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, …",
             "signal": "Opportunity"
           },
           {
-            "headline": "New York Times sues SpaceX over Grok copyright infringement",
-            "why_it_matters": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court …",
+            "headline": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+            "why_it_matters": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a ver…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-            "why_it_matters": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them o…",
+            "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+            "why_it_matters": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated in…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-            "why_it_matters": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns…",
+            "headline": "Vampire Survivors is joining Netflix’s TV games lineup",
+            "why_it_matters": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includ…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Here are the first photos from NASA’s new Roman Space Telescope",
-            "why_it_matters": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way,…",
+            "headline": "A data center trade group set new standards for companies",
+            "why_it_matters": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The c…",
             "signal": "Opportunity"
           }
         ],
@@ -525,10 +524,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
-            "The Verge’s 2026 in review",
-            "The year the techlash came to city council",
-            "Laptops in 2026 are all about the haves and the have-nots",
-            "Instagram will alert parents when teens interact with likely sextortion scammers"
+            "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+            "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+            "Apple’s robot HomeView may launch next year",
+            "Brand-new PS5 games can ship on disc in 2028"
           ],
           "confidence": "Medium"
         },
@@ -538,12 +537,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's positive news headlines",
-          "latest news summary the",
+          "today's mixed news headlines",
+          "latest news summary skydance&#8217;s",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Technology: The Verge’s 2026 in review\n\nTechnology Sentiment: Positive (+0.25)\n\nRead the full breakdown: https://tldrnews.info\n\n#2026 #1300 #3dprinted #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Technology: Skydance&#8217;s co-CEO thinks it could be as big as YouTube\n\nTechnology Sentiment: Mixed (+0.13)\n\nRead the full breakdown: https://tldrnews.info\n\n#Games #2028 #Alleged #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "sports": {
       "key": "sports",
