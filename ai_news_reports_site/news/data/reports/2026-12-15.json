@@ -1,10 +1,11 @@
 {
   "date": "2026-12-15",
-  "generated_at_utc": "2026-12-15T22:27:05Z",
+  "generated_at_utc": "2026-12-16T06:52:26Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
-    "trump"
+    "trump",
+    "russia"
   ],
   "categories": {
     "world": {
@@ -16,11 +17,25 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.2344,
+        "score": -0.2191,
         "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.391, dampened ×0.6 → -0.2344). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.365, dampened ×0.6 → -0.2191). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
+        {
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 05:53:15 GMT",
+          "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+          "source": "BBC News"
+        },
+        {
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 01:44:27 GMT",
+          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "source": "BBC News"
+        },
         {
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
@@ -29,17 +44,10 @@
           "source": "BBC News"
         },
         {
-          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 18:22:58 GMT",
-          "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Oklahoma town reels after police force quits following violent traffic stop",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 11:00:17 GMT",
-          "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 18:02:43 GMT",
+          "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
           "source": "BBC News"
         },
         {
@@ -54,6 +62,27 @@
           "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
           "published": "Tue, 15 Dec 2026 19:32:53 GMT",
           "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 18:22:58 GMT",
+          "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Israel and EU's top diplomats promise to repair strained relations",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 14:46:47 GMT",
+          "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Oklahoma town reels after police force quits following violent traffic stop",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 11:00:17 GMT",
+          "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
           "source": "BBC News"
         },
         {
@@ -76,60 +105,37 @@
           "published": "Tue, 15 Dec 2026 11:32:52 GMT",
           "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
           "source": "BBC News"
-        },
-        {
-          "title": "Three people injured after planes clip tails at JFK airport in New York",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 12:51:18 GMT",
-          "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-          "source": "BBC News"
-        },
-        {
-          "title": "UN decries Haiti raids that killed nearly 300 people",
-          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 17:32:27 GMT",
-          "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Top court asks for Air India crash report to be submitted confidentially",
-          "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 11:29:12 GMT",
-          "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 11:21:45 GMT",
-          "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-          "source": "BBC News"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Russia and Ukraine begin largest prisoner exchange of the war.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.234). Top story: Russia and Ukraine begin largest prisoner exchange of the war.",
+        "key_takeaway": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.219). Top story: Trump closes G20 summit saying Putin wants a deal, but Zelensky does not.",
         "key_themes": [
+          "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "G20 exposes rifts between Trump and allies on Russia",
           "Russia and Ukraine begin largest prisoner exchange of the war",
-          "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "Oklahoma town reels after police force quits following violent traffic stop",
-          "AfD premier plans office to organise 'remigration' from eastern German state",
-          "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive"
+          "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "AfD premier plans office to organise 'remigration' from eastern German state"
         ],
         "notable_headlines": [
+          {
+            "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+            "why_it_matters": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+            "signal": "Risk"
+          },
+          {
+            "headline": "G20 exposes rifts between Trump and allies on Russia",
+            "why_it_matters": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+            "signal": "Risk"
+          },
           {
             "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
             "why_it_matters": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
             "signal": "Risk"
           },
           {
-            "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-            "why_it_matters": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "Oklahoma town reels after police force quits following violent traffic stop",
-            "why_it_matters": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+            "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+            "why_it_matters": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
             "signal": "Risk"
           },
           {
@@ -143,18 +149,13 @@
             "signal": "Risk"
           },
           {
-            "headline": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-            "why_it_matters": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+            "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+            "why_it_matters": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
             "signal": "Risk"
           },
           {
-            "headline": "Belgium confirms raids on houses linked to DR Congo president",
-            "why_it_matters": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "South Africa's top court strikes down rape law in landmark ruling on consent",
-            "why_it_matters": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+            "headline": "Israel and EU's top diplomats promise to repair strained relations",
+            "why_it_matters": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
             "signal": "Risk"
           }
         ],
@@ -170,10 +171,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+            "G20 exposes rifts between Trump and allies on Russia",
             "Russia and Ukraine begin largest prisoner exchange of the war",
-            "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-            "Oklahoma town reels after police force quits following violent traffic stop",
-            "AfD premier plans office to organise 'remigration' from eastern German state"
+            "Point at which humans can no longer keep pace with AI has begun, Anthropic says"
           ],
           "confidence": "Medium"
         },
@@ -184,11 +185,11 @@
         ],
         "related_topics": [
           "today's mixed news headlines",
-          "latest news summary russia",
+          "latest news summary trump",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: Russia and Ukraine begin largest prisoner exchange of the war\n\nWorld Sentiment: Mixed (-0.23)\n\nRead the full breakdown: https://tldrnews.info\n\n#Africas #Agrees #Answer #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: Trump closes G20 summit saying Putin wants a deal, but Zelensky does not\n\nWorld Sentiment: Mixed (-0.22)\n\nRead the full breakdown: https://tldrnews.info\n\n#Trump #Russia #Agrees #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
@@ -388,6 +389,13 @@
       },
       "items": [
         {
+          "title": "Sky blue is the future of LG’s RGB LED TVs",
+          "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+          "published": "2026-12-15T20:00:00-05:00",
+          "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired [&#8230;]",
+          "source": "The Verge"
+        },
+        {
           "title": "Gemini’s computer use is now free on Mac",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
           "published": "2026-12-15T16:45:14-05:00",
@@ -449,26 +457,24 @@
           "published": "2026-12-15T13:46:25-05:00",
           "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#8230;]",
           "source": "The Verge"
-        },
-        {
-          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-          "published": "2026-12-15T13:12:17-05:00",
-          "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [&#8230;]",
-          "source": "The Verge"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Gemini’s computer use is now free on Mac.",
-        "summary": "10 headlines were curated for this category. Overall sentiment is positive (0.336). Top story: Gemini’s computer use is now free on Mac.",
+        "key_takeaway": "Sky blue is the future of LG’s RGB LED TVs.",
+        "summary": "10 headlines were curated for this category. Overall sentiment is positive (0.336). Top story: Sky blue is the future of LG’s RGB LED TVs.",
         "key_themes": [
+          "Sky blue is the future of LG’s RGB LED TVs",
           "Gemini’s computer use is now free on Mac",
           "The New York Times reaches AI licensing deal with Google",
           "Skylight’s latest smart calendars have returned to their best price of the year",
-          "Grand Theft Auto VI on PS5 is discounted for the first time",
-          "Bluesky gets an edit button"
+          "Grand Theft Auto VI on PS5 is discounted for the first time"
         ],
         "notable_headlines": [
+          {
+            "headline": "Sky blue is the future of LG’s RGB LED TVs",
+            "why_it_matters": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding o…",
+            "signal": "Opportunity"
+          },
           {
             "headline": "Gemini’s computer use is now free on Mac",
             "why_it_matters": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f…",
@@ -503,11 +509,6 @@
             "headline": "Of course the Avengers sat down with Kai Cenat",
             "why_it_matters": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the …",
             "signal": "Opportunity"
-          },
-          {
-            "headline": "AI is getting smarter — and better at hiding what it’s up to",
-            "why_it_matters": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024…",
-            "signal": "Opportunity"
           }
         ],
         "future_outlook": {
@@ -522,10 +523,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "Sky blue is the future of LG’s RGB LED TVs",
             "Gemini’s computer use is now free on Mac",
             "The New York Times reaches AI licensing deal with Google",
-            "Skylight’s latest smart calendars have returned to their best price of the year",
-            "Grand Theft Auto VI on PS5 is discounted for the first time"
+            "Skylight’s latest smart calendars have returned to their best price of the year"
           ],
           "confidence": "Medium"
         },
@@ -536,11 +537,11 @@
         ],
         "related_topics": [
           "today's positive news headlines",
-          "latest news summary gemini’s",
+          "latest news summary sky",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Technology: Gemini’s computer use is now free on Mac\n\nTechnology Sentiment: Positive (+0.34)\n\nRead the full breakdown: https://tldrnews.info\n\n#Auto #Avengers #Best #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Technology: Sky blue is the future of LG’s RGB LED TVs\n\nTechnology Sentiment: Positive (+0.34)\n\nRead the full breakdown: https://tldrnews.info\n\n#Auto #Avengers #Best #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "sports": {
       "key": "sports",
