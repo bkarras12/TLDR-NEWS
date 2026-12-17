@@ -1,10 +1,11 @@
 {
   "date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T21:59:51Z",
+  "generated_at_utc": "2026-12-17T03:09:58Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
-    "trump"
+    "trump",
+    "reveal"
   ],
   "categories": {
     "world": {
@@ -16,15 +17,15 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.3529,
+        "score": -0.2742,
         "label": "Negative",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.588, dampened ×0.6 → -0.3529). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.457, dampened ×0.6 → -0.2742). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
           "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 20:46:34 GMT",
+          "published": "Thu, 17 Dec 2026 01:00:52 GMT",
           "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
           "source": "BBC News"
         },
@@ -33,6 +34,13 @@
           "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
           "published": "Wed, 16 Dec 2026 14:22:58 GMT",
           "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 00:59:09 GMT",
+          "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
           "source": "BBC News"
         },
         {
@@ -50,7 +58,7 @@
           "source": "BBC News"
         },
         {
-          "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
           "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
           "published": "Wed, 16 Dec 2026 19:26:16 GMT",
           "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
@@ -85,36 +93,29 @@
           "source": "BBC News"
         },
         {
+          "title": "Latvian security guard jailed for spying for Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 22:15:30 GMT",
+          "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+          "source": "BBC News"
+        },
+        {
           "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
           "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
           "published": "Wed, 16 Dec 2026 18:10:29 GMT",
           "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
           "source": "BBC News"
-        },
-        {
-          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 16:02:12 GMT",
-          "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 15:46:04 GMT",
-          "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
-          "source": "BBC News"
         }
       ],
       "ai_report": {
         "key_takeaway": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is negative (-0.353). Top story: Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is negative (-0.274). Top story: Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says.",
         "key_themes": [
           "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
           "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
           "US Supreme Court to review E Jean Carroll judgement against Trump",
-          "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-          "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death"
+          "France's National Rally criticised over plan to attend tribute to Auschwitz survivor"
         ],
         "notable_headlines": [
           {
@@ -128,6 +129,11 @@
             "signal": "Risk"
           },
           {
+            "headline": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+            "why_it_matters": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+            "signal": "Risk"
+          },
+          {
             "headline": "US Supreme Court to review E Jean Carroll judgement against Trump",
             "why_it_matters": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
             "signal": "Risk"
@@ -138,7 +144,7 @@
             "signal": "Risk"
           },
           {
-            "headline": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+            "headline": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
             "why_it_matters": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
             "signal": "Risk"
           },
@@ -150,11 +156,6 @@
           {
             "headline": "Florida couple charged after pet raccoon kills baby at nursery",
             "why_it_matters": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-            "why_it_matters": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
             "signal": "Risk"
           }
         ],
@@ -172,8 +173,8 @@
           "watch_list": [
             "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
             "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-            "US Supreme Court to review E Jean Carroll judgement against Trump",
-            "France's National Rally criticised over plan to attend tribute to Auschwitz survivor"
+            "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+            "US Supreme Court to review E Jean Carroll judgement against Trump"
           ],
           "confidence": "Medium"
         },
@@ -188,7 +189,7 @@
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says\n\nWorld Sentiment: Negative (-0.35)\n\nRead the full breakdown: https://tldrnews.info\n\n#Attend #Charged #Abuse #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says\n\nWorld Sentiment: Negative (-0.27)\n\nRead the full breakdown: https://tldrnews.info\n\n#Attend #Charged #1999 #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
@@ -551,146 +552,146 @@
         "feed_url": "https://www.espn.com/espn/rss/news"
       },
       "sentiment": {
-        "score": 0.0943,
+        "score": 0.1226,
         "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.157, dampened ×0.6 → +0.0943). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.204, dampened ×0.6 → +0.1226). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
-          "title": "Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?",
-          "url": "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14",
-          "published": "Mon, 14 Dec 2026 12:41:51 EST",
-          "summary": "JSN is at 1,548 yards and 14 TD catches through 13 games. Has there ever been a better WR season?",
+          "title": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
+          "published": "Wed, 16 Dec 2026 21:59:32 EST",
+          "summary": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
           "source": "ESPN"
         },
         {
-          "title": "ACC puts record 7 players on AP All-America 1st team; Jeremiah Smith unanimous pick",
-          "url": "https://www.espn.com/college-football/story/_/id/50781611/acc-puts-record-7-players-ap-all-america-first-team",
-          "published": "Mon, 14 Dec 2026 12:43:51 EST",
-          "summary": "The ACC placed a record seven players on The Associated Press All-America first team released Monday, and Heisman Trophy winner Jeremiah Smith of Ohio State was a unanimous pick.",
+          "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+          "url": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+          "published": "Wed, 16 Dec 2026 21:59:32 EST",
+          "summary": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while he is ruled ineligible by the NCAA, per sources.",
           "source": "ESPN"
         },
         {
-          "title": "Sources: NFL investigating leaguewide coaches' headset outage from early slate",
-          "url": "https://www.espn.com/nfl/story/_/id/50780719/sources-nfl-investigating-leaguewide-coach-headset-outage",
-          "published": "Mon, 14 Dec 2026 12:43:51 EST",
-          "summary": "The NFL is investigating a leaguewide outage of coaches' headsets during Sunday's games, sources told NFL Network.",
+          "title": "Creditors file $15.7M involuntary bankruptcy petition vs. Mayweather",
+          "url": "https://www.espn.com/boxing/story/_/id/50800424/creditors-file-157m-bankruptcy-petition-vs-floyd-mayweather",
+          "published": "Wed, 16 Dec 2026 21:59:31 EST",
+          "summary": "Three creditors have filed a $15.7 million involuntary bankruptcy petition against boxer Floyd Mayweather Jr. over unpaid debts.",
           "source": "ESPN"
         },
         {
-          "title": "Notre Dame up to No. 5 in women's AP hoops poll; South Carolina unanimous No. 1",
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50781607/notre-dame-no-5-women-ap-hoops-poll-sc-no-1",
-          "published": "Mon, 14 Dec 2026 12:43:51 EST",
-          "summary": "Notre Dame jumped up to No. 5 in the AP Top 25 women's basketball poll, as South Carolina stayed the unanimous No. 1 followed by Michigan, Texas and USC.",
+          "title": "Bucs excuse Irving for 'personal reasons'; Mayfield to back RB 'no matter what'",
+          "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+          "published": "Wed, 16 Dec 2026 21:59:31 EST",
+          "summary": "Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
           "source": "ESPN"
         },
         {
-          "title": "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback",
-          "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
-          "published": "Mon, 14 Dec 2026 12:43:51 EST",
-          "summary": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify last week's loss to the Patriots.",
+          "title": "Haliburton's injury woes continue as Pacers star exits with sore left leg",
+          "url": "https://www.espn.com/nba/story/_/id/50804751/pacers-tyrese-haliburton-exits-vs-warriors-sore-left-leg",
+          "published": "Wed, 16 Dec 2026 21:59:31 EST",
+          "summary": "Tyrese Haliburton left in the third quarter of Wednesday night's win over the Warriors with a left hamstring issue, the latest in a frustrating string of injuries for the Pacers star.",
           "source": "ESPN"
         },
         {
-          "title": "Source: LB Bush, Bears' second-leading tackler, has torn ACL",
-          "url": "https://www.espn.com/nfl/story/_/id/50781175/source-bears-lb-devin-bush-torn-acl",
-          "published": "Mon, 14 Dec 2026 12:43:51 EST",
-          "summary": "Bears linebacker Devin Bush suffered a season-ending torn ACL in his right knee in Sunday's victory over the Dolphins, a source told ESPN's Adam Schefter.",
+          "title": "Crump-led Duke ends UCLA's 41-game win streak",
+          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50805154/aaliyah-crump-duke-end-ucla-41-game-winning-streak",
+          "published": "Wed, 16 Dec 2026 21:59:32 EST",
+          "summary": "No. 16 Duke earned a 65-56 win over No. 10 UCLA on Wednesday night, ending the Bruins' 41-game winning streak.",
           "source": "ESPN"
         },
         {
-          "title": "Packers' LaFleur regrets 59-yard FG try, says headset convo led to decision",
-          "url": "https://www.espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
-          "published": "Mon, 14 Dec 2026 12:43:51 EST",
-          "summary": "Matt LaFleur said a conversation on the headset led him to call for a 59-yard field goal attempt that ended up swinging momentum away from the Packers in their collapse against the Bills. \"Hindsight's 20/20. Wish we would've punted the football,\" he said.",
+          "title": "Benson had talks about moving Pels to Louisville amid funding battle",
+          "url": "https://www.espn.com/nba/story/_/id/50802802/gayle-benson-had-talks-moving-pelicans-louisville",
+          "published": "Wed, 16 Dec 2026 21:59:32 EST",
+          "summary": "Gayle Benson acknowledged she has had discussions about relocating the team to Louisville amidst a battle over funding renovations for the Smoothie King Center.",
           "source": "ESPN"
         },
         {
-          "title": "Miami to host third CFP national championship game in 2030",
-          "url": "https://www.espn.com/college-football/story/_/id/50781163/miami-host-third-cfp-national-championship-game-2030",
-          "published": "Mon, 14 Dec 2026 12:43:51 EST",
-          "summary": "The College Football Playoff national championship game will return to Miami for a third time in 2030, making it the first city to host the title game three times.",
+          "title": "Nurse says Sixers can't react to trade rumors amid Embiid-AD report",
+          "url": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
+          "published": "Wed, 16 Dec 2026 22:05:32 EST",
+          "summary": "Nick Nurse dismissed the narrative that the 76ers are looking to trade Joel Embiid, adding that \"all kinds of stars\" are included in trade rumors every season.",
           "source": "ESPN"
         },
         {
-          "title": "Lions' Clark hopes to avoid suspension after losing his cool following ejection",
-          "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
-          "published": "Mon, 14 Dec 2026 12:43:51 EST",
-          "summary": "Lions safety Chuck Clark was ejected Sunday after throwing punches at Titans tackle JC Latham.",
+          "title": "🎵 'Crazy in Love' at Super Bowl LXI? Beyoncé could join Jay-Z at halftime",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+          "published": "Wed, 16 Dec 2026 21:59:32 EST",
+          "summary": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
           "source": "ESPN"
         },
         {
-          "title": "⛳ From King James to 'LeAce James': LeBron has a personal first in golf",
-          "url": "https://www.espn.com/nba/story/_/id/50774114/lebron-james-first-hole-one",
-          "published": "Mon, 14 Dec 2026 12:43:51 EST",
-          "summary": "The 76ers star shared his first ace on Instagram, drawing reactions from Stephen Curry, Jamie Foxx and Callaway Golf.",
+          "title": "Picking MVPs for every bowl game: Tulsa wins Salute to Veterans bowl in the final minute",
+          "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+          "published": "Wed, 16 Dec 2026 20:36:56 EST",
+          "summary": "Our college football experts will pick MVPs from all 37 non-playoff bowl games.",
           "source": "ESPN"
         },
         {
-          "title": "The main things to know from Sunday's Week 14 games: What we learned from 49ers, Bills and Browns wins",
-          "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
-          "published": "Mon, 14 Dec 2026 10:52:30 EST",
-          "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game.",
+          "title": "CJ Carr to the Falcons? Yates predicts every Round 1 pick in his new 2027 NFL mock draft",
+          "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+          "published": "Wed, 16 Dec 2026 16:42:34 EST",
+          "summary": "With the College Football Playoff on deck, Field Yates is projecting which draft prospects could go in Round 1 -- including four QBs in the top 10.",
           "source": "ESPN"
         },
         {
-          "title": "Are AFC playoff teams set? Sorting Week 14 NFL overreactions",
-          "url": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch",
-          "published": "Mon, 14 Dec 2026 10:52:30 EST",
-          "summary": "Are the Commanders playoff-bound after all? We're overreacting to Week 14.",
+          "title": "What we're hearing on the coaching carousel, the NFC East, more: Fowler and Graziano share NFL buzz",
+          "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
+          "published": "Wed, 16 Dec 2026 20:54:01 EST",
+          "summary": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
           "source": "ESPN"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (0.094). Top story: Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?.",
+        "key_takeaway": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (0.123). Top story: Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner.",
         "key_themes": [
-          "Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?",
-          "ACC puts record 7 players on AP All-America 1st team; Jeremiah Smith unanimous pick",
-          "Sources: NFL investigating leaguewide coaches' headset outage from early slate",
-          "Notre Dame up to No. 5 in women's AP hoops poll; South Carolina unanimous No. 1",
-          "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback"
+          "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+          "Creditors file $15.7M involuntary bankruptcy petition vs. Mayweather",
+          "Bucs excuse Irving for 'personal reasons'; Mayfield to back RB 'no matter what'",
+          "Haliburton's injury woes continue as Pacers star exits with sore left leg"
         ],
         "notable_headlines": [
           {
-            "headline": "Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?",
-            "why_it_matters": "JSN is at 1,548 yards and 14 TD catches through 13 games. Has there ever been a better WR season?",
-            "signal": "Unclear"
+            "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+            "why_it_matters": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+            "signal": "Opportunity"
           },
           {
-            "headline": "ACC puts record 7 players on AP All-America 1st team; Jeremiah Smith unanimous pick",
-            "why_it_matters": "The ACC placed a record seven players on The Associated Press All-America first team released Monday, and Heisman Trophy winner Jeremiah Smith of Ohio State was a unanimous pick.",
-            "signal": "Unclear"
+            "headline": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+            "why_it_matters": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while he is ruled ineligi…",
+            "signal": "Opportunity"
           },
           {
-            "headline": "Sources: NFL investigating leaguewide coaches' headset outage from early slate",
-            "why_it_matters": "The NFL is investigating a leaguewide outage of coaches' headsets during Sunday's games, sources told NFL Network.",
-            "signal": "Unclear"
+            "headline": "Creditors file $15.7M involuntary bankruptcy petition vs. Mayweather",
+            "why_it_matters": "Three creditors have filed a $15.7 million involuntary bankruptcy petition against boxer Floyd Mayweather Jr. over unpaid debts.",
+            "signal": "Opportunity"
           },
           {
-            "headline": "Notre Dame up to No. 5 in women's AP hoops poll; South Carolina unanimous No. 1",
-            "why_it_matters": "Notre Dame jumped up to No. 5 in the AP Top 25 women's basketball poll, as South Carolina stayed the unanimous No. 1 followed by Michigan, Texas and USC.",
-            "signal": "Unclear"
+            "headline": "Bucs excuse Irving for 'personal reasons'; Mayfield to back RB 'no matter what'",
+            "why_it_matters": "Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
+            "signal": "Opportunity"
           },
           {
-            "headline": "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback",
-            "why_it_matters": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify …",
-            "signal": "Unclear"
+            "headline": "Haliburton's injury woes continue as Pacers star exits with sore left leg",
+            "why_it_matters": "Tyrese Haliburton left in the third quarter of Wednesday night's win over the Warriors with a left hamstring issue, the latest in a frustrating string of injuries for the Pacers star.",
+            "signal": "Opportunity"
           },
           {
-            "headline": "Source: LB Bush, Bears' second-leading tackler, has torn ACL",
-            "why_it_matters": "Bears linebacker Devin Bush suffered a season-ending torn ACL in his right knee in Sunday's victory over the Dolphins, a source told ESPN's Adam Schefter.",
-            "signal": "Unclear"
+            "headline": "Crump-led Duke ends UCLA's 41-game win streak",
+            "why_it_matters": "No. 16 Duke earned a 65-56 win over No. 10 UCLA on Wednesday night, ending the Bruins' 41-game winning streak.",
+            "signal": "Opportunity"
           },
           {
-            "headline": "Packers' LaFleur regrets 59-yard FG try, says headset convo led to decision",
-            "why_it_matters": "Matt LaFleur said a conversation on the headset led him to call for a 59-yard field goal attempt that ended up swinging momentum away from the Packers in their collapse against the Bills. \"Hindsight's 20/20. Wish we woul…",
-            "signal": "Unclear"
+            "headline": "Benson had talks about moving Pels to Louisville amid funding battle",
+            "why_it_matters": "Gayle Benson acknowledged she has had discussions about relocating the team to Louisville amidst a battle over funding renovations for the Smoothie King Center.",
+            "signal": "Opportunity"
           },
           {
-            "headline": "Miami to host third CFP national championship game in 2030",
-            "why_it_matters": "The College Football Playoff national championship game will return to Miami for a third time in 2030, making it the first city to host the title game three times.",
-            "signal": "Unclear"
+            "headline": "Nurse says Sixers can't react to trade rumors amid Embiid-AD report",
+            "why_it_matters": "Nick Nurse dismissed the narrative that the 76ers are looking to trade Joel Embiid, adding that \"all kinds of stars\" are included in trade rumors every season.",
+            "signal": "Opportunity"
           }
         ],
         "future_outlook": {
@@ -705,10 +706,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
-            "Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?",
-            "ACC puts record 7 players on AP All-America 1st team; Jeremiah Smith unanimous pick",
-            "Sources: NFL investigating leaguewide coaches' headset outage from early slate",
-            "Notre Dame up to No. 5 in women's AP hoops poll; South Carolina unanimous No. 1"
+            "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+            "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+            "Creditors file $15.7M involuntary bankruptcy petition vs. Mayweather",
+            "Bucs excuse Irving for 'personal reasons'; Mayfield to back RB 'no matter what'"
           ],
           "confidence": "Medium"
         },
@@ -719,11 +720,11 @@
         ],
         "related_topics": [
           "today's mixed news headlines",
-          "latest news summary barnwell:",
+          "latest news summary sources:",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Sports: Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?\n\nSports Sentiment: Mixed (+0.09)\n\nRead the full breakdown: https://tldrnews.info\n\n#Headset #Unanimous #2030 #Sports #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Sports: Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner\n\nSports Sentiment: Mixed (+0.12)\n\nRead the full breakdown: https://tldrnews.info\n\n#Amid #157m #41game #Sports #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "science": {
       "key": "science",
