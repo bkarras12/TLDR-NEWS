@@ -1,12 +1,13 @@
 {
   "date": "2026-12-17",
-  "generated_at_utc": "2026-12-17T18:46:51Z",
+  "generated_at_utc": "2026-12-18T02:03:32Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
-    "tiktok",
     "trump",
-    "game"
+    "nvidia",
+    "congress",
+    "chips"
   ],
   "categories": {
     "world": {
@@ -18,16 +19,30 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.2402,
-        "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.400, dampened ×0.6 → -0.2402). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": -0.2614,
+        "label": "Negative",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.436, dampened ×0.6 → -0.2614). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
+        {
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 23:57:19 GMT",
+          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+          "source": "BBC News"
+        },
         {
           "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
           "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
           "published": "Thu, 17 Dec 2026 11:20:14 GMT",
           "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+          "source": "BBC News"
+        },
+        {
+          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 00:32:48 GMT",
+          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
           "source": "BBC News"
         },
         {
@@ -38,10 +53,31 @@
           "source": "BBC News"
         },
         {
-          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 14:55:05 GMT",
-          "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 16:38:34 GMT",
+          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+          "source": "BBC News"
+        },
+        {
+          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 23:22:33 GMT",
+          "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+          "source": "BBC News"
+        },
+        {
+          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 22:13:02 GMT",
+          "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+          "source": "BBC News"
+        },
+        {
+          "title": "At least 13 killed by mudslide in Peruvian Andes",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 20:51:07 GMT",
+          "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
           "source": "BBC News"
         },
         {
@@ -52,17 +88,10 @@
           "source": "BBC News"
         },
         {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 16:38:34 GMT",
-          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-          "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 13:52:29 GMT",
-          "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 14:55:05 GMT",
+          "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
           "source": "BBC News"
         },
         {
@@ -73,55 +102,37 @@
           "source": "BBC News"
         },
         {
-          "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 10:12:48 GMT",
-          "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-          "source": "BBC News"
-        },
-        {
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 14:03:48 GMT",
-          "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 14:42:20 GMT",
-          "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 17:46:04 GMT",
-          "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Former fighter pilot extradited from Australia to face charges in US",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 06:05:08 GMT",
-          "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+          "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+          "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 13:52:29 GMT",
+          "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
           "source": "BBC News"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Sara Duterte ousted as Philippines vice-president and banned from politics.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.240). Top story: Sara Duterte ousted as Philippines vice-president and banned from politics.",
+        "key_takeaway": "New Epstein files bill becomes law after US Congress overrides Trump veto.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is negative (-0.261). Top story: New Epstein files bill becomes law after US Congress overrides Trump veto.",
         "key_themes": [
+          "New Epstein files bill becomes law after US Congress overrides Trump veto",
           "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
           "Israel's new government condemned for advancing plans for 3,000 settler homes",
-          "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "Sicily to offer €500 a month to stop young people leaving",
           "Five countries first to receive cash from UN loss and damage climate fund"
         ],
         "notable_headlines": [
           {
+            "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "why_it_matters": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "signal": "Risk"
+          },
+          {
             "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
             "why_it_matters": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+            "signal": "Risk"
+          },
+          {
+            "headline": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+            "why_it_matters": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
             "signal": "Risk"
           },
           {
@@ -130,33 +141,23 @@
             "signal": "Risk"
           },
           {
-            "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-            "why_it_matters": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-            "signal": "Risk"
-          },
-          {
-            "headline": "Sicily to offer €500 a month to stop young people leaving",
-            "why_it_matters": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-            "signal": "Risk"
-          },
-          {
             "headline": "Five countries first to receive cash from UN loss and damage climate fund",
             "why_it_matters": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
             "signal": "Risk"
           },
           {
-            "headline": "Pilots were warned of bad weather before fatal Florida jet crash",
-            "why_it_matters": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+            "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+            "why_it_matters": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
             "signal": "Risk"
           },
           {
-            "headline": "Teacher fined for taping children's mouths in Swedish preschool class",
-            "why_it_matters": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+            "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+            "why_it_matters": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
             "signal": "Risk"
           },
           {
-            "headline": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-            "why_it_matters": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+            "headline": "At least 13 killed by mudslide in Peruvian Andes",
+            "why_it_matters": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
             "signal": "Risk"
           }
         ],
@@ -172,10 +173,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "New Epstein files bill becomes law after US Congress overrides Trump veto",
             "Sara Duterte ousted as Philippines vice-president and banned from politics",
-            "Israel's new government condemned for advancing plans for 3,000 settler homes",
-            "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-            "Sicily to offer €500 a month to stop young people leaving"
+            "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+            "Israel's new government condemned for advancing plans for 3,000 settler homes"
           ],
           "confidence": "Medium"
         },
@@ -185,12 +186,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's mixed news headlines",
-          "latest news summary sara",
+          "today's negative news headlines",
+          "latest news summary new",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: Sara Duterte ousted as Philippines vice-president and banned from politics\n\nWorld Sentiment: Mixed (-0.24)\n\nRead the full breakdown: https://tldrnews.info\n\n#Politics #3000 #Advancing #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: New Epstein files bill becomes law after US Congress overrides Trump veto\n\nWorld Sentiment: Negative (-0.26)\n\nRead the full breakdown: https://tldrnews.info\n\n#3000 #Advancing #Andes #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
@@ -201,16 +202,23 @@
         "feed_url": "https://www.theguardian.com/business/rss"
       },
       "sentiment": {
-        "score": 0.057,
-        "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.095, dampened ×0.6 → +0.0570). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": -0.0092,
+        "label": "Neutral",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.015, dampened ×0.6 → -0.0092). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
+        {
+          "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+          "published": "Thu, 17 Dec 2026 19:15:50 GMT",
+          "summary": "<p>Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/17/howard-lutnick-commerce-secretary-senate-testimony-nvidia-latest-updates\">Lutnick testifies to Senate committee – follow live</a></p></li></ul><p><a href=\"https://www.theguardian.com/us-news/2026/nov/22/howard-lutnick-nvidia-china\">Howard Lutnick</a>, the US commerce secretary and a key ally of Donald Tru",
+          "source": "The Guardian"
+        },
         {
           "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
           "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
           "published": "Thu, 17 Dec 2026 13:16:11 GMT",
-          "summary": "<p>European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.</p><p>The EU",
+          "summary": "<p>European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users</p><p>The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.</p><p>The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnerable adults, leading to “excessive and compulsive use of the app”.",
           "source": "The Guardian"
         },
         {
@@ -263,13 +271,6 @@
           "source": "The Guardian"
         },
         {
-          "title": "Warren Buffett’s will sets aside millions for his longtime employees",
-          "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-          "published": "Tue, 15 Dec 2026 00:34:43 GMT",
-          "summary": "<p>Billionaire leaves millions to family, assistant and CFO, and $100,000 for Berkshire Hathaway workers of six months or more</p><p><a href=\"https://www.theguardian.com/business/warrenbuffett\">Warren Buffett</a>’s will spells out that his wife will receive $100m and his three kids will each get $20m, but the billionaire also set aside money for all the longtime employees at Berkshire Hathaway headquarters.</p><p>Debbie Bosanek, Buffett’s assistant of decades, will receive $3m and longtime chief",
-          "source": "The Guardian"
-        },
-        {
           "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
           "url": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
           "published": "Wed, 16 Dec 2026 12:00:37 GMT",
@@ -292,19 +293,24 @@
         }
       ],
       "ai_report": {
-        "key_takeaway": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (0.057). Top story: TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app.",
+        "key_takeaway": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is neutral (-0.009). Top story: US commerce secretary faces furious bipartisan grilling over Nvidia chips in China.",
         "key_themes": [
+          "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
           "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
           "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
           "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-          "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-          "Over $200m worth of stolen Nvidia chips found in two trucks in California"
+          "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds"
         ],
         "notable_headlines": [
           {
+            "headline": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+            "why_it_matters": "<p>Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/17/howard-lutnick-commerce-se…",
+            "signal": "Unclear"
+          },
+          {
             "headline": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-            "why_it_matters": "<p>European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-e…",
+            "why_it_matters": "<p>European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users</p><p>The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and orde…",
             "signal": "Unclear"
           },
           {
@@ -336,11 +342,6 @@
             "headline": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
             "why_it_matters": "<p>The president will be interviewed for seven hours ‘on the record’ over a two-day period next month</p><p>After months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump fi…",
             "signal": "Unclear"
-          },
-          {
-            "headline": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-            "why_it_matters": "<p>Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction plan</p><p>BP has pushed back its forecast for the global decline in oil and gas demand to 2035 as it set …",
-            "signal": "Unclear"
           }
         ],
         "future_outlook": {
@@ -355,10 +356,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
             "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
             "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-            "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-            "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds"
+            "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo"
           ],
           "confidence": "Medium"
         },
@@ -368,12 +369,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's mixed news headlines",
-          "latest news summary tiktok",
+          "today's neutral news headlines",
+          "latest news summary us",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Business: TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app\n\nBusiness Sentiment: Mixed (+0.06)\n\nRead the full breakdown: https://tldrnews.info\n\n#10bn #19bn #200m #Business #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Business: US commerce secretary faces furious bipartisan grilling over Nvidia chips in China\n\nBusiness Sentiment: Neutral (-0.01)\n\nRead the full breakdown: https://tldrnews.info\n\n#Chips #Nvidia #10bn #Business #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "technology": {
       "key": "technology",
@@ -384,131 +385,131 @@
         "feed_url": "https://www.theverge.com/rss/index.xml"
       },
       "sentiment": {
-        "score": 0.2948,
-        "label": "Positive",
-        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.491, dampened ×0.6 → +0.2948). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": 0.1982,
+        "label": "Mixed",
+        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.330, dampened ×0.6 → +0.1982). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
-          "title": "You can use Claude to dictate text in other apps and websites now",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-          "published": "2026-12-17T13:12:25-05:00",
-          "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "published": "2026-12-17T21:01:55-05:00",
+          "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-          "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-          "published": "2026-12-17T13:12:00-05:00",
-          "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) [&#8230;]",
+          "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+          "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+          "published": "2026-12-17T18:52:44-05:00",
+          "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-          "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-          "published": "2026-12-17T11:32:31-05:00",
-          "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while the Edge [&#8230;]",
+          "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+          "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+          "published": "2026-12-17T18:05:35-05:00",
+          "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "The Halide camera app is now faster at capturing photos",
-          "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-          "published": "2026-12-17T10:50:56-05:00",
-          "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update [&#8230;]",
+          "title": "Netflix will stream the World Cup in 2030 and 2034",
+          "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+          "published": "2026-12-17T18:04:20-05:00",
+          "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-          "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-          "published": "2026-12-17T10:41:55-05:00",
-          "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't [&#8230;]",
+          "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+          "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+          "published": "2026-12-17T17:00:03-05:00",
+          "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-          "published": "2026-12-17T10:00:00-05:00",
-          "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all [&#8230;]",
+          "title": "Congress found a guy they’re madder at than Jensen Huang",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "published": "2026-12-17T16:56:23-05:00",
+          "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "GTA VI had the biggest game launch in US history",
-          "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-          "published": "2026-12-17T09:54:28-05:00",
-          "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already [&#8230;]",
+          "title": "I’ve tested many Switch 2 controllers, and these are the best",
+          "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+          "published": "2026-12-17T16:00:00-05:00",
+          "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "GTA VI has made me obsessed with virtual photography",
-          "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-          "published": "2026-12-17T09:00:00-05:00",
-          "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-level heist planners, or efficient killers on the level of John Wick. For me, [&#8230;]",
+          "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+          "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+          "published": "2026-12-17T15:15:00-05:00",
+          "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-          "published": "2026-12-17T08:30:00-05:00",
-          "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
+          "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+          "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+          "published": "2026-12-17T14:15:00-05:00",
+          "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-          "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-          "published": "2026-12-17T08:07:21-05:00",
-          "summary": "TikTok has been fined &#8364;1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the [&#8230;]",
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "published": "2026-12-17T13:53:08-05:00",
+          "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
           "source": "The Verge"
         }
       ],
       "ai_report": {
-        "key_takeaway": "You can use Claude to dictate text in other apps and websites now.",
-        "summary": "10 headlines were curated for this category. Overall sentiment is positive (0.295). Top story: You can use Claude to dictate text in other apps and websites now.",
+        "key_takeaway": "Meta’s massive AI data center is putting Congress’ new permitting law to the test.",
+        "summary": "10 headlines were curated for this category. Overall sentiment is mixed (0.198). Top story: Meta’s massive AI data center is putting Congress’ new permitting law to the test.",
         "key_themes": [
-          "You can use Claude to dictate text in other apps and websites now",
-          "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-          "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-          "The Halide camera app is now faster at capturing photos",
-          "Spotify will let you stream your own uploaded music and podcast files anywhere"
+          "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+          "Dreame drops out of CES 2027 amid signs of financial trouble",
+          "Netflix will stream the World Cup in 2030 and 2034",
+          "Googlebooks are getting a new Apps Lab for running Linux apps"
         ],
         "notable_headlines": [
           {
-            "headline": "You can use Claude to dictate text in other apps and websites now",
-            "why_it_matters": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu…",
+            "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+            "why_it_matters": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-            "why_it_matters": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month…",
+            "headline": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+            "why_it_matters": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has bee…",
             "signal": "Opportunity"
           },
           {
-            "headline": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-            "why_it_matters": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. Yo…",
+            "headline": "Dreame drops out of CES 2027 amid signs of financial trouble",
+            "why_it_matters": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has…",
             "signal": "Opportunity"
           },
           {
-            "headline": "The Halide camera app is now faster at capturing photos",
-            "why_it_matters": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that sk…",
+            "headline": "Netflix will stream the World Cup in 2030 and 2034",
+            "why_it_matters": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part o…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-            "why_it_matters": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home…",
+            "headline": "Googlebooks are getting a new Apps Lab for running Linux apps",
+            "why_it_matters": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebo…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-            "why_it_matters": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an…",
+            "headline": "Congress found a guy they’re madder at than Jensen Huang",
+            "why_it_matters": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling o…",
             "signal": "Opportunity"
           },
           {
-            "headline": "GTA VI had the biggest game launch in US history",
-            "why_it_matters": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the b…",
+            "headline": "I’ve tested many Switch 2 controllers, and these are the best",
+            "why_it_matters": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireles…",
             "signal": "Opportunity"
           },
           {
-            "headline": "GTA VI has made me obsessed with virtual photography",
-            "why_it_matters": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - d…",
+            "headline": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+            "why_it_matters": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cord…",
             "signal": "Opportunity"
           }
         ],
@@ -524,10 +525,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
-            "You can use Claude to dictate text in other apps and websites now",
-            "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-            "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-            "The Halide camera app is now faster at capturing photos"
+            "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+            "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+            "Dreame drops out of CES 2027 amid signs of financial trouble",
+            "Netflix will stream the World Cup in 2030 and 2034"
           ],
           "confidence": "Medium"
         },
@@ -537,12 +538,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's positive news headlines",
-          "latest news summary you",
+          "today's mixed news headlines",
+          "latest news summary meta’s",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Technology: You can use Claude to dictate text in other apps and websites now\n\nTechnology Sentiment: Positive (+0.29)\n\nRead the full breakdown: https://tldrnews.info\n\n#Fitbit #Anywhere #Apps #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Technology: Meta’s massive AI data center is putting Congress’ new permitting law to the test\n\nTechnology Sentiment: Mixed (+0.20)\n\nRead the full breakdown: https://tldrnews.info\n\n#Apps #Congress #2027 #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "sports": {
       "key": "sports",
