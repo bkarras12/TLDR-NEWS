@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated_at_utc": "2026-12-20T18:05:08Z",
+  "generated_at_utc": "2026-12-21T01:58:18Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
@@ -16,9 +16,9 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.2407,
-        "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.401, dampened ×0.6 → -0.2407). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": -0.2598,
+        "label": "Negative",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.433, dampened ×0.6 → -0.2598). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
@@ -31,7 +31,7 @@
         {
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 15:50:30 GMT",
+          "published": "Sun, 20 Dec 2026 22:19:15 GMT",
           "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
           "source": "BBC News"
         },
@@ -74,7 +74,7 @@
           "title": "Vance calls out hecklers as he's booed at conservative conference",
           "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
           "published": "Sun, 20 Dec 2026 15:29:13 GMT",
-          "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+          "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
           "source": "BBC News"
         },
         {
@@ -108,7 +108,7 @@
       ],
       "ai_report": {
         "key_takeaway": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.241). Top story: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is negative (-0.260). Top story: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut.",
         "key_themes": [
           "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
           "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -154,7 +154,7 @@
           },
           {
             "headline": "Vance calls out hecklers as he's booed at conservative conference",
-            "why_it_matters": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+            "why_it_matters": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
             "signal": "Risk"
           }
         ],
@@ -183,12 +183,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's mixed news headlines",
+          "today's negative news headlines",
           "latest news summary tens",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut\n\nWorld Sentiment: Mixed (-0.24)\n\nRead the full breakdown: https://tldrnews.info\n\n#Bans #Beirut #Booed #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut\n\nWorld Sentiment: Negative (-0.26)\n\nRead the full breakdown: https://tldrnews.info\n\n#Bans #Beirut #Booed #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
