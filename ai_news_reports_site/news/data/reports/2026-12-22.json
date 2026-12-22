@@ -1,13 +1,10 @@
 {
   "date": "2026-12-22",
-  "generated_at_utc": "2026-12-22T09:43:56Z",
+  "generated_at_utc": "2026-12-22T20:06:50Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
-    "nvidia",
-    "passes",
-    "bill",
-    "congress"
+    "trump"
   ],
   "categories": {
     "world": {
@@ -19,30 +16,65 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.2275,
+        "score": -0.2152,
         "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.379, dampened ×0.6 → -0.2275). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.359, dampened ×0.6 → -0.2152). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 15:18:27 GMT",
+          "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 17:58:06 GMT",
+          "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 12:57:35 GMT",
+          "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+          "source": "BBC News"
+        },
+        {
+          "title": "China and EU criticise US move to restrict AI chip exports",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 06:54:51 GMT",
-          "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+          "published": "Tue, 22 Dec 2026 14:38:28 GMT",
+          "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
           "source": "BBC News"
         },
         {
-          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 06:00:17 GMT",
-          "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 14:07:48 GMT",
+          "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
           "source": "BBC News"
         },
         {
-          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 18:35:49 GMT",
-          "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 16:41:08 GMT",
+          "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Houthis and Yemen government trade blame after strike kills 17",
+          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 17:11:51 GMT",
+          "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 12:47:13 GMT",
+          "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
           "source": "BBC News"
         },
         {
@@ -53,10 +85,10 @@
           "source": "BBC News"
         },
         {
-          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 22:44:35 GMT",
-          "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 18:05:19 GMT",
+          "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
           "source": "BBC News"
         },
         {
@@ -67,97 +99,62 @@
           "source": "BBC News"
         },
         {
-          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 17:59:27 GMT",
-          "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Two polar bears killed in Iceland after rare sighting in country",
-          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 18:58:37 GMT",
-          "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-          "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 17:38:19 GMT",
-          "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Greenland's PM says plan made in case he was seized by US",
-          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 16:47:35 GMT",
-          "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-          "source": "BBC News"
-        },
-        {
-          "title": "US passes bill to ban prediction market bets on death and war",
-          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 02:55:57 GMT",
-          "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Why Canada is asking citizens to keep cash on hand",
-          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 23:02:47 GMT",
-          "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 19:51:49 GMT",
+          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
           "source": "BBC News"
         }
       ],
       "ai_report": {
-        "key_takeaway": "US Congress passes AI chip export restrictions in wake of Nvidia scandal.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.228). Top story: US Congress passes AI chip export restrictions in wake of Nvidia scandal.",
+        "key_takeaway": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.215). Top story: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire.",
         "key_themes": [
-          "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-          "Ukrainians in 'tormented city' see life upended by Russian strikes",
-          "India bans foreigners from joining anti-government protests",
-          "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace"
+          "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "Six members of Maradona's medical team guilty of contributing to his death",
+          "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "China and EU criticise US move to restrict AI chip exports",
+          "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda"
         ],
         "notable_headlines": [
           {
-            "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-            "why_it_matters": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+            "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+            "why_it_matters": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
             "signal": "Risk"
           },
           {
-            "headline": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-            "why_it_matters": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+            "headline": "Six members of Maradona's medical team guilty of contributing to his death",
+            "why_it_matters": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
             "signal": "Risk"
           },
           {
-            "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-            "why_it_matters": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+            "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+            "why_it_matters": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
             "signal": "Risk"
           },
           {
-            "headline": "India bans foreigners from joining anti-government protests",
-            "why_it_matters": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+            "headline": "China and EU criticise US move to restrict AI chip exports",
+            "why_it_matters": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
             "signal": "Risk"
           },
           {
-            "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-            "why_it_matters": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+            "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+            "why_it_matters": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
             "signal": "Risk"
           },
           {
-            "headline": "Singapore jails man who punched passenger for reclining seat on flight",
-            "why_it_matters": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+            "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+            "why_it_matters": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
             "signal": "Risk"
           },
           {
-            "headline": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-            "why_it_matters": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+            "headline": "Houthis and Yemen government trade blame after strike kills 17",
+            "why_it_matters": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
             "signal": "Risk"
           },
           {
-            "headline": "Two polar bears killed in Iceland after rare sighting in country",
-            "why_it_matters": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+            "headline": "Iran blames US for deadly drone strike in Iraq",
+            "why_it_matters": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
             "signal": "Risk"
           }
         ],
@@ -173,10 +170,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
-            "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-            "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-            "Ukrainians in 'tormented city' see life upended by Russian strikes",
-            "India bans foreigners from joining anti-government protests"
+            "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+            "Six members of Maradona's medical team guilty of contributing to his death",
+            "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+            "China and EU criticise US move to restrict AI chip exports"
           ],
           "confidence": "Medium"
         },
@@ -187,11 +184,11 @@
         ],
         "related_topics": [
           "today's mixed news headlines",
-          "latest news summary us",
+          "latest news summary russia",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: US Congress passes AI chip export restrictions in wake of Nvidia scandal\n\nWorld Sentiment: Mixed (-0.23)\n\nRead the full breakdown: https://tldrnews.info\n\n#Strikes #Alexander #Antigovernment #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire\n\nWorld Sentiment: Mixed (-0.22)\n\nRead the full breakdown: https://tldrnews.info\n\n#Death #Iran #Russia #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
@@ -202,11 +199,18 @@
         "feed_url": "https://www.theguardian.com/business/rss"
       },
       "sentiment": {
-        "score": -0.1088,
+        "score": -0.1481,
         "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.181, dampened ×0.6 → -0.1088). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.247, dampened ×0.6 → -0.1481). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
+        {
+          "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+          "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+          "published": "Tue, 22 Dec 2026 12:00:04 GMT",
+          "summary": "<p>Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January</p><p>Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.</p><p>Often billed as a safe haven against inflation and political turmoil, gold is instead down by almost 17% since 1 January, in a year dominated by <a href=\"https://www.theguardian.com/world/ng-interactive/2026/aug/28/how-the-iran-war-unfolded-every-attack-and-oil-price-",
+          "source": "The Guardian"
+        },
         {
           "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
           "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
@@ -264,17 +268,10 @@
           "source": "The Guardian"
         },
         {
-          "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-          "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
-          "published": "Wed, 16 Dec 2026 20:59:39 GMT",
-          "summary": "<p>Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election</p><p>Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020 presidential election, is doubling down on efforts to get details on the network’s decision <a href=\"https://www.theguardian.com/media/2026/sep/03/maria-bartiromo-fox-news-departure\">to abruptly part ways</a> with longtime host Maria Bartirom",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-          "published": "Fri, 18 Dec 2026 11:00:05 GMT",
-          "summary": "<p>The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US</p><p>Ever since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking for her advice.</p><p>Her <a href=\"https://www.theguardian.com/us-news/2025/jan/19/lina-khan-ftc-legacy-trump\">tenure</a> as chair of the Federal Trade Commission (FTC) during the Biden administration honed Khan’s reputati",
+          "title": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
+          "url": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
+          "published": "Tue, 22 Dec 2026 11:00:02 GMT",
+          "summary": "<p>Veteran broadcaster said Trump’s lame duck period will be a critical time for the country and for her work on MS Now</p><p>Is <a href=\"https://www.theguardian.com/media/rachel-maddow\">Rachel Maddow</a> feeling optimistic about the future of the country after November’s “blue wave” elections handed control of Congress – and many state legislative houses – to <a href=\"https://www.theguardian.com/us-news/democrats\">Democrats</a>?</p><p>“I don’t have the words to adequately convey the size of my",
           "source": "The Guardian"
         },
         {
@@ -285,24 +282,29 @@
           "source": "The Guardian"
         },
         {
-          "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
-          "published": "Wed, 16 Dec 2026 12:00:37 GMT",
-          "summary": "<p>Healthcare workers and medical facilities begin to feel impacts of Trump’s cuts to Medicaid and Medicare </p><p>Angel Hendrickson works in home care in LaPorte, Indiana, caring for clients with debilitating illnesses.</p><p>In January, Hendrickson, 27, became one of the more than <a href=\"https://indianacapitalchronicle.com/2026/08/03/lives-are-compromised-inside-indianas-medicaid-enrollment-decline/\">343,000 people</a> in Indiana who lost Medicaid coverage – the federal and state program tha",
+          "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+          "published": "Fri, 18 Dec 2026 11:00:05 GMT",
+          "summary": "<p>The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US</p><p>Ever since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking for her advice.</p><p>Her <a href=\"https://www.theguardian.com/us-news/2025/jan/19/lina-khan-ftc-legacy-trump\">tenure</a> as chair of the Federal Trade Commission (FTC) during the Biden administration honed Khan’s reputati",
           "source": "The Guardian"
         }
       ],
       "ai_report": {
-        "key_takeaway": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.109). Top story: As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry.",
+        "key_takeaway": "Gold poised for worst year since 2013 and first annual fall in four years.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.148). Top story: Gold poised for worst year since 2013 and first annual fall in four years.",
         "key_themes": [
+          "Gold poised for worst year since 2013 and first annual fall in four years",
           "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
           "US Senate passes export-control bill amid Nvidia concerns",
           "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-          "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-          "California passes historic ban on some artificial stone products amid lung disease crisis"
+          "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China"
         ],
         "notable_headlines": [
+          {
+            "headline": "Gold poised for worst year since 2013 and first annual fall in four years",
+            "why_it_matters": "<p>Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January</p><p>Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious m…",
+            "signal": "Risk"
+          },
           {
             "headline": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
             "why_it_matters": "<p>‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches</p><p>In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the <a href=\"ht…",
@@ -337,11 +339,6 @@
             "headline": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
             "why_it_matters": "<p>European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users</p><p>The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and orde…",
             "signal": "Risk"
-          },
-          {
-            "headline": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-            "why_it_matters": "<p>Maryland store was first to unionize, and after Apple shut it down workers decided to stay together</p><p>Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival t…",
-            "signal": "Risk"
           }
         ],
         "future_outlook": {
@@ -356,10 +353,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "Gold poised for worst year since 2013 and first annual fall in four years",
             "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
             "US Senate passes export-control bill amid Nvidia concerns",
-            "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-            "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China"
+            "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office"
           ],
           "confidence": "Medium"
         },
@@ -370,11 +367,11 @@
         ],
         "related_topics": [
           "today's mixed news headlines",
-          "latest news summary as",
+          "latest news summary gold",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Business: As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry\n\nBusiness Sentiment: Mixed (-0.11)\n\nRead the full breakdown: https://tldrnews.info\n\n#Passes #Amid #Nvidia #Business #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Business: Gold poised for worst year since 2013 and first annual fall in four years\n\nBusiness Sentiment: Mixed (-0.15)\n\nRead the full breakdown: https://tldrnews.info\n\n#Passes #Amid #Nvidia #Business #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "technology": {
       "key": "technology",
@@ -385,131 +382,131 @@
         "feed_url": "https://www.theverge.com/rss/index.xml"
       },
       "sentiment": {
-        "score": 0.26,
-        "label": "Positive",
-        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.433, dampened ×0.6 → +0.2600). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": 0.2315,
+        "label": "Mixed",
+        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.386, dampened ×0.6 → +0.2315). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
-          "title": "Nvidia scandal propels Congress to crack down on chip exports",
-          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-          "published": "2026-12-21T18:05:26-05:00",
-          "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "published": "2026-12-22T14:43:10-05:00",
+          "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Congress approves warrantless surveillance — but swears change is coming",
-          "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-          "published": "2026-12-21T17:37:01-05:00",
-          "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]",
+          "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+          "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+          "published": "2026-12-22T14:33:44-05:00",
+          "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with signing in to [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-          "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-          "published": "2026-12-21T16:42:20-05:00",
-          "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
+          "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+          "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+          "published": "2026-12-22T12:49:44-05:00",
+          "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-          "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-          "published": "2026-12-21T15:50:41-05:00",
-          "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]",
+          "title": "Amazon is now knocking more than 80 percent off select streaming services",
+          "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+          "published": "2026-12-22T11:00:00-05:00",
+          "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1.99 a month for two [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "published": "2026-12-21T14:00:00-05:00",
-          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+          "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+          "published": "2026-12-22T10:19:40-05:00",
+          "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-          "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-          "published": "2026-12-21T12:57:29-05:00",
-          "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when [&#8230;]",
+          "title": "Cheap stuff that doesn’t suck, take 4",
+          "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+          "published": "2026-12-22T09:44:11-05:00",
+          "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-          "published": "2026-12-21T12:22:16-05:00",
-          "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [&#8230;]",
+          "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+          "published": "2026-12-22T09:09:36-05:00",
+          "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-          "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-          "published": "2026-12-21T10:45:26-05:00",
-          "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates [&#8230;]",
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "published": "2026-12-22T08:27:18-05:00",
+          "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "The AirPods Max 2 are still down to their lowest price",
-          "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-          "published": "2026-12-21T10:42:24-05:00",
-          "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling [&#8230;]",
+          "title": "The Arc browser is dead. It’s also everywhere",
+          "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+          "published": "2026-12-22T08:00:00-05:00",
+          "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made [&#8230;]",
           "source": "The Verge"
         },
         {
-          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-          "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-          "published": "2026-12-21T10:00:00-05:00",
-          "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
+          "title": "The danger in Surprise",
+          "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+          "published": "2026-12-22T07:30:00-05:00",
+          "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning [&#8230;]",
           "source": "The Verge"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Nvidia scandal propels Congress to crack down on chip exports.",
-        "summary": "10 headlines were curated for this category. Overall sentiment is positive (0.260). Top story: Nvidia scandal propels Congress to crack down on chip exports.",
+        "key_takeaway": "Mathematicians challenge OpenAI to show its receipts.",
+        "summary": "10 headlines were curated for this category. Overall sentiment is mixed (0.232). Top story: Mathematicians challenge OpenAI to show its receipts.",
         "key_themes": [
-          "Nvidia scandal propels Congress to crack down on chip exports",
-          "Congress approves warrantless surveillance — but swears change is coming",
-          "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-          "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-          "Anthropic debuts new models with controversial restrictions on AI research"
+          "Mathematicians challenge OpenAI to show its receipts",
+          "Xbox service is ‘back to normal’ after this morning’s outage",
+          "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+          "Amazon is now knocking more than 80 percent off select streaming services",
+          "FTC sues Roblox for allegedly misleading parents about child safety"
         ],
         "notable_headlines": [
           {
-            "headline": "Nvidia scandal propels Congress to crack down on chip exports",
-            "why_it_matters": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday…",
+            "headline": "Mathematicians challenge OpenAI to show its receipts",
+            "why_it_matters": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner …",
             "signal": "Opportunity"
           },
           {
-            "headline": "Congress approves warrantless surveillance — but swears change is coming",
-            "why_it_matters": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal governmen…",
+            "headline": "Xbox service is ‘back to normal’ after this morning’s outage",
+            "why_it_matters": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetecto…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-            "why_it_matters": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Late…",
+            "headline": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+            "why_it_matters": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great tit…",
             "signal": "Opportunity"
           },
           {
-            "headline": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-            "why_it_matters": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on Dece…",
+            "headline": "Amazon is now knocking more than 80 percent off select streaming services",
+            "why_it_matters": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to …",
             "signal": "Opportunity"
           },
           {
-            "headline": "Anthropic debuts new models with controversial restrictions on AI research",
-            "why_it_matters": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was…",
+            "headline": "FTC sues Roblox for allegedly misleading parents about child safety",
+            "why_it_matters": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to pr…",
             "signal": "Opportunity"
           },
           {
-            "headline": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-            "why_it_matters": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Pape…",
+            "headline": "Cheap stuff that doesn’t suck, take 4",
+            "why_it_matters": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it of…",
             "signal": "Opportunity"
           },
           {
-            "headline": "Coinbase customers’ identity verification data was exposed in a data breach",
-            "why_it_matters": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could b…",
+            "headline": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+            "why_it_matters": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrul…",
             "signal": "Opportunity"
           },
           {
-            "headline": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-            "why_it_matters": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" …",
+            "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
+            "why_it_matters": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot…",
             "signal": "Opportunity"
           }
         ],
@@ -525,10 +522,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
-            "Nvidia scandal propels Congress to crack down on chip exports",
-            "Congress approves warrantless surveillance — but swears change is coming",
-            "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-            "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored"
+            "Mathematicians challenge OpenAI to show its receipts",
+            "Xbox service is ‘back to normal’ after this morning’s outage",
+            "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+            "Amazon is now knocking more than 80 percent off select streaming services"
           ],
           "confidence": "Medium"
         },
@@ -538,12 +535,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's positive news headlines",
-          "latest news summary nvidia",
+          "today's mixed news headlines",
+          "latest news summary mathematicians",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Technology: Nvidia scandal propels Congress to crack down on chip exports\n\nTechnology Sentiment: Positive (+0.26)\n\nRead the full breakdown: https://tldrnews.info\n\n#Congress #Data #Ahead #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Technology: Mathematicians challenge OpenAI to show its receipts\n\nTechnology Sentiment: Mixed (+0.23)\n\nRead the full breakdown: https://tldrnews.info\n\n#2026 #Admits #Allegedly #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "sports": {
       "key": "sports",
@@ -737,11 +734,32 @@
         "feed_url": "https://www.sciencedaily.com/rss/top/science.xml"
       },
       "sentiment": {
-        "score": 0.1956,
-        "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.326, dampened ×0.6 → +0.1956). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": 0.2673,
+        "label": "Positive",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg +0.446, dampened ×0.6 → +0.2673). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
+        {
+          "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "published": "Tue, 22 Dec 2026 08:59:40 EST",
+          "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+          "published": "Mon, 21 Dec 2026 07:31:27 EST",
+          "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+          "source": "ScienceDaily"
+        },
+        {
+          "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+          "published": "Tue, 22 Dec 2026 10:37:12 EST",
+          "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+          "source": "ScienceDaily"
+        },
         {
           "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
           "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
@@ -771,6 +789,13 @@
           "source": "ScienceDaily"
         },
         {
+          "title": "This bacteria-powered computer gets more powerful as it grows",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+          "published": "Mon, 21 Dec 2026 22:47:23 EST",
+          "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
+          "source": "ScienceDaily"
+        },
+        {
           "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
           "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
           "published": "Mon, 21 Dec 2026 08:00:53 EST",
@@ -797,47 +822,34 @@
           "published": "Thu, 17 Dec 2026 00:57:12 EST",
           "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
           "source": "ScienceDaily"
-        },
-        {
-          "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-          "published": "Fri, 18 Dec 2026 23:11:40 EST",
-          "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
-          "source": "ScienceDaily"
-        },
-        {
-          "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-          "published": "Thu, 17 Dec 2026 06:43:09 EST",
-          "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
-          "source": "ScienceDaily"
-        },
-        {
-          "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-          "published": "Thu, 17 Dec 2026 03:16:48 EST",
-          "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
-          "source": "ScienceDaily"
-        },
-        {
-          "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-          "published": "Thu, 17 Dec 2026 07:15:25 EST",
-          "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
-          "source": "ScienceDaily"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (0.196). Top story: Scientists found the missing nutrients bees need, boosting colonies up to 15-fold.",
+        "key_takeaway": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is positive (0.267). Top story: Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth.",
         "key_themes": [
+          "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+          "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+          "Stanford scientists discover a surprising seafood that may reverse signs of aging",
           "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-          "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-          "James Webb’s mysterious Little Red Dots may not be what we thought",
-          "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-          "Scientists discover a bizarre worm that deletes 61% of its own DNA"
+          "One of the biggest ozone holes in nearly 50 years has formed over Antarctica"
         ],
         "notable_headlines": [
+          {
+            "headline": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+            "why_it_matters": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary colli…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+            "why_it_matters": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remar…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+            "why_it_matters": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-…",
+            "signal": "Opportunity"
+          },
           {
             "headline": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
             "why_it_matters": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winte…",
@@ -859,23 +871,8 @@
             "signal": "Opportunity"
           },
           {
-            "headline": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-            "why_it_matters": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological proces…",
-            "signal": "Opportunity"
-          },
-          {
-            "headline": "Scientists discover a better way to make materials glow in the dark",
-            "why_it_matters": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of custo…",
-            "signal": "Opportunity"
-          },
-          {
-            "headline": "Scientists discover a hidden weakness in “forever chemicals”",
-            "why_it_matters": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byp…",
-            "signal": "Opportunity"
-          },
-          {
-            "headline": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-            "why_it_matters": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The …",
+            "headline": "This bacteria-powered computer gets more powerful as it grows",
+            "why_it_matters": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough…",
             "signal": "Opportunity"
           }
         ],
@@ -891,10 +888,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
-            "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-            "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-            "James Webb’s mysterious Little Red Dots may not be what we thought",
-            "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice"
+            "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+            "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+            "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+            "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold"
           ],
           "confidence": "Medium"
         },
@@ -904,12 +901,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's mixed news headlines",
-          "latest news summary scientists",
+          "today's positive news headlines",
+          "latest news summary moon",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Science: Scientists found the missing nutrients bees need, boosting colonies up to 15-fold\n\nScience Sentiment: Mixed (+0.20)\n\nRead the full breakdown: https://tldrnews.info\n\n#Scientists #Discover #Secret #Science #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Science: Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth\n\nScience Sentiment: Positive (+0.27)\n\nRead the full breakdown: https://tldrnews.info\n\n#Boosting #Scientists #15fold #Science #BreakingNews #News #WorldNews #Headlines #Trending"
     }
   }
 }
