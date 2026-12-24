@@ -1,10 +1,12 @@
 {
   "date": "2026-12-23",
-  "generated_at_utc": "2026-12-23T19:45:37Z",
+  "generated_at_utc": "2026-12-24T03:07:27Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
-    "trump"
+    "trump",
+    "christmas",
+    "ukraine"
   ],
   "categories": {
     "world": {
@@ -16,9 +18,9 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.1887,
+        "score": -0.1033,
         "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.314, dampened ×0.6 → -0.1887). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.172, dampened ×0.6 → -0.1033). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
@@ -26,6 +28,34 @@
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "published": "Wed, 23 Dec 2026 18:43:15 GMT",
           "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "source": "BBC News"
+        },
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 00:39:29 GMT",
+          "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 23:54:02 GMT",
+          "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 01:46:12 GMT",
+          "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+          "source": "BBC News"
+        },
+        {
+          "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 19:55:03 GMT",
+          "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
           "source": "BBC News"
         },
         {
@@ -76,50 +106,42 @@
           "published": "Wed, 23 Dec 2026 11:09:01 GMT",
           "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
           "source": "BBC News"
-        },
-        {
-          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 10:54:54 GMT",
-          "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Dozens killed in second deadly mudslide in Peru in a week",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 10:18:51 GMT",
-          "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-          "source": "BBC News"
-        },
-        {
-          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 01:18:57 GMT",
-          "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-          "source": "BBC News"
-        },
-        {
-          "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 08:04:26 GMT",
-          "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-          "source": "BBC News"
         }
       ],
       "ai_report": {
         "key_takeaway": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.189). Top story: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.103). Top story: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches.",
         "key_themes": [
           "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-          "Anthropic's internal AI agents could cheat safety controls, report says",
-          "Serbia's student movement finally agrees choice for PM two months after ousting Vučić"
+          "US and China agree to extend trade truce by six months",
+          "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "Severe weather sweeps across US on busiest travel day before Christmas",
+          "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties"
         ],
         "notable_headlines": [
           {
             "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
             "why_it_matters": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+            "signal": "Risk"
+          },
+          {
+            "headline": "US and China agree to extend trade truce by six months",
+            "why_it_matters": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+            "signal": "Risk"
+          },
+          {
+            "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+            "why_it_matters": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+            "signal": "Risk"
+          },
+          {
+            "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
+            "why_it_matters": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+            "signal": "Risk"
+          },
+          {
+            "headline": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+            "why_it_matters": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
             "signal": "Risk"
           },
           {
@@ -136,26 +158,6 @@
             "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
             "why_it_matters": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
             "signal": "Risk"
-          },
-          {
-            "headline": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-            "why_it_matters": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
-            "why_it_matters": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-            "why_it_matters": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-            "signal": "Risk"
-          },
-          {
-            "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
-            "why_it_matters": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-            "signal": "Risk"
           }
         ],
         "future_outlook": {
@@ -171,9 +173,9 @@
           ],
           "watch_list": [
             "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-            "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-            "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-            "Anthropic's internal AI agents could cheat safety controls, report says"
+            "US and China agree to extend trade truce by six months",
+            "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+            "Severe weather sweeps across US on busiest travel day before Christmas"
           ],
           "confidence": "Medium"
         },
@@ -188,7 +190,7 @@
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches\n\nWorld Sentiment: Mixed (-0.19)\n\nRead the full breakdown: https://tldrnews.info\n\n#Access #Action #Aged #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches\n\nWorld Sentiment: Mixed (-0.10)\n\nRead the full breakdown: https://tldrnews.info\n\n#Christmas #Ukraine #Access #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
@@ -382,11 +384,25 @@
         "feed_url": "https://www.theverge.com/rss/index.xml"
       },
       "sentiment": {
-        "score": 0.2939,
-        "label": "Positive",
-        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.490, dampened ×0.6 → +0.2939). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": 0.1914,
+        "label": "Mixed",
+        "rationale": "Average of 10 per-headline sentiment scores (raw avg +0.319, dampened ×0.6 → +0.1914). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
+        {
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "published": "2026-12-23T16:40:44-05:00",
+          "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
+          "source": "The Verge"
+        },
+        {
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "published": "2026-12-23T16:09:22-05:00",
+          "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously [&#8230;]",
+          "source": "The Verge"
+        },
         {
           "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
           "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
@@ -442,33 +458,29 @@
           "published": "2026-12-23T09:03:21-05:00",
           "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
           "source": "The Verge"
-        },
-        {
-          "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-          "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-          "published": "2026-12-23T08:30:00-05:00",
-          "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere. [&#8230;]",
-          "source": "The Verge"
-        },
-        {
-          "title": "The year wearables got creepy",
-          "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-          "published": "2026-12-23T08:00:00-05:00",
-          "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and [&#8230;]",
-          "source": "The Verge"
         }
       ],
       "ai_report": {
-        "key_takeaway": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today.",
-        "summary": "10 headlines were curated for this category. Overall sentiment is positive (0.294). Top story: The Kobo Libra Colour is a great Kindle alternative that’s $30 off today.",
+        "key_takeaway": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’.",
+        "summary": "10 headlines were curated for this category. Overall sentiment is mixed (0.191). Top story: SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’.",
         "key_themes": [
+          "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "Tesla delivers first steering-wheel-less Cybercab to private buyer",
           "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
           "Samsung’s new stove will watch your pot so it doesn’t boil over",
-          "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "2026, shipped",
-          "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off"
+          "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
         ],
         "notable_headlines": [
+          {
+            "headline": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+            "why_it_matters": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarif…",
+            "signal": "Opportunity"
+          },
+          {
+            "headline": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+            "why_it_matters": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the G…",
+            "signal": "Opportunity"
+          },
           {
             "headline": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
             "why_it_matters": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the exce…",
@@ -498,16 +510,6 @@
             "headline": "Claude is refusing to do a ton of math now",
             "why_it_matters": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throt…",
             "signal": "Opportunity"
-          },
-          {
-            "headline": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-            "why_it_matters": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exq…",
-            "signal": "Opportunity"
-          },
-          {
-            "headline": "Friend’s AI pendant is now $999 per month",
-            "why_it_matters": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is sett…",
-            "signal": "Opportunity"
           }
         ],
         "future_outlook": {
@@ -522,10 +524,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+            "Tesla delivers first steering-wheel-less Cybercab to private buyer",
             "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-            "Samsung’s new stove will watch your pot so it doesn’t boil over",
-            "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-            "2026, shipped"
+            "Samsung’s new stove will watch your pot so it doesn’t boil over"
           ],
           "confidence": "Medium"
         },
@@ -535,12 +537,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's positive news headlines",
-          "latest news summary the",
+          "today's mixed news headlines",
+          "latest news summary spacex",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "Technology: The Kobo Libra Colour is a great Kindle alternative that’s $30 off today\n\nTechnology Sentiment: Positive (+0.29)\n\nRead the full breakdown: https://tldrnews.info\n\n#2026 #Alternative #Anthropics #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
+      "tweet_text": "Technology: SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’\n\nTechnology Sentiment: Mixed (+0.19)\n\nRead the full breakdown: https://tldrnews.info\n\n#2026 #Alternative #Anthropics #Tech #BreakingNews #News #WorldNews #Headlines #Trending"
     },
     "sports": {
       "key": "sports",
