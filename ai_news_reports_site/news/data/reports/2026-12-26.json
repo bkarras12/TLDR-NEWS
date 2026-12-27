@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated_at_utc": "2026-12-26T18:34:35Z",
+  "generated_at_utc": "2026-12-27T02:25:25Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
@@ -16,11 +16,25 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.2373,
-        "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.396, dampened ×0.6 → -0.2373). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "score": -0.3599,
+        "label": "Negative",
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.600, dampened ×0.6 → -0.3599). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
+        {
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 00:38:41 GMT",
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 00:40:13 GMT",
+          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "source": "BBC News"
+        },
         {
           "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -36,17 +50,17 @@
           "source": "BBC News"
         },
         {
-          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 18:27:47 GMT",
-          "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 19:03:59 GMT",
+          "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
           "source": "BBC News"
         },
         {
-          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 18:18:43 GMT",
-          "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 23:03:13 GMT",
+          "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
           "source": "BBC News"
         },
         {
@@ -54,6 +68,13 @@
           "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
           "published": "Sat, 26 Dec 2026 16:14:23 GMT",
           "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+          "source": "BBC News"
+        },
+        {
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 20:45:16 GMT",
+          "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
           "source": "BBC News"
         },
         {
@@ -83,40 +104,29 @@
           "published": "Sat, 26 Dec 2026 00:02:20 GMT",
           "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
           "source": "BBC News"
-        },
-        {
-          "title": "Bruce Willis' wife calls for US dementia registry",
-          "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 25 Dec 2026 21:01:04 GMT",
-          "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-          "source": "BBC News"
-        },
-        {
-          "title": "Al Jazeera network banned from operating in Pakistan",
-          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 07:05:51 GMT",
-          "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-          "source": "BBC News"
-        },
-        {
-          "title": "US storm continues to disrupt holiday travel",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 15:12:08 GMT",
-          "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-          "source": "BBC News"
         }
       ],
       "ai_report": {
-        "key_takeaway": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.237). Top story: Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire.",
+        "key_takeaway": "Hezbollah's top military commander targeted in air strike, Israel says.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is negative (-0.360). Top story: Hezbollah's top military commander targeted in air strike, Israel says.",
         "key_themes": [
+          "Hezbollah's top military commander targeted in air strike, Israel says",
+          "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
           "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
           "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "Hezbollah protests hit airport again after Christmas pause in Beirut",
-          "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return"
+          "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC"
         ],
         "notable_headlines": [
+          {
+            "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+            "why_it_matters": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "signal": "Risk"
+          },
+          {
+            "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+            "why_it_matters": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "signal": "Risk"
+          },
           {
             "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
             "why_it_matters": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
@@ -128,13 +138,13 @@
             "signal": "Risk"
           },
           {
-            "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-            "why_it_matters": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+            "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+            "why_it_matters": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
             "signal": "Risk"
           },
           {
-            "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-            "why_it_matters": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+            "headline": "Beirut suspends all flights as protests block roads again after Christmas pause",
+            "why_it_matters": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
             "signal": "Risk"
           },
           {
@@ -143,18 +153,8 @@
             "signal": "Risk"
           },
           {
-            "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-            "why_it_matters": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
-            "why_it_matters": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-            "signal": "Risk"
-          },
-          {
-            "headline": "Japan's defence minister admits failures over soldier's death",
-            "why_it_matters": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+            "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+            "why_it_matters": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
             "signal": "Risk"
           }
         ],
@@ -170,10 +170,10 @@
             "Cross-category spillover effects may become clearer with additional reporting."
           ],
           "watch_list": [
+            "Hezbollah's top military commander targeted in air strike, Israel says",
+            "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
             "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-            "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-            "Hezbollah protests hit airport again after Christmas pause in Beirut",
-            "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
+            "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
           ],
           "confidence": "Medium"
         },
@@ -183,12 +183,12 @@
           "OpenAI generation failed (RateLimitError). Used deterministic fallback."
         ],
         "related_topics": [
-          "today's mixed news headlines",
-          "latest news summary zelensky",
+          "today's negative news headlines",
+          "latest news summary hezbollah's",
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire\n\nWorld Sentiment: Mixed (-0.24)\n\nRead the full breakdown: https://tldrnews.info\n\n#Ahead #Border #Christmas #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: Hezbollah's top military commander targeted in air strike, Israel says\n\nWorld Sentiment: Negative (-0.36)\n\nRead the full breakdown: https://tldrnews.info\n\n#Ahead #Christmas #Israel #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
