@@ -1,10 +1,9 @@
 {
   "date": "2026-12-30",
-  "generated_at_utc": "2026-12-30T23:06:01Z",
+  "generated_at_utc": "2026-12-31T03:34:41Z",
   "timezone": "America/Denver",
   "model": "gpt-4o-mini",
   "trending_topics": [
-    "another",
     "trump",
     "cuba",
     "boss"
@@ -19,9 +18,9 @@
         "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
       },
       "sentiment": {
-        "score": -0.229,
+        "score": -0.1428,
         "label": "Mixed",
-        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.382, dampened ×0.6 → -0.2290). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
+        "rationale": "Average of 12 per-headline sentiment scores (raw avg -0.238, dampened ×0.6 → -0.1428). This is a coarse signal; interpret as overall tone, not factual positivity/negativity."
       },
       "items": [
         {
@@ -46,6 +45,13 @@
           "source": "BBC News"
         },
         {
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 01:52:39 GMT",
+          "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+          "source": "BBC News"
+        },
+        {
           "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
           "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
           "published": "Wed, 30 Dec 2026 16:27:31 GMT",
@@ -60,13 +66,6 @@
           "source": "BBC News"
         },
         {
-          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 15:35:16 GMT",
-          "summary": "The latest attacks have drawn condemnation from countries around the world.",
-          "source": "BBC News"
-        },
-        {
           "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
           "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
           "published": "Wed, 30 Dec 2026 19:17:46 GMT",
@@ -74,10 +73,17 @@
           "source": "BBC News"
         },
         {
-          "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 01:16:09 GMT",
+          "summary": "The latest attacks have drawn condemnation from countries around the world.",
+          "source": "BBC News"
+        },
+        {
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
           "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 18:09:22 GMT",
-          "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+          "published": "Thu, 31 Dec 2026 02:19:56 GMT",
+          "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
           "source": "BBC News"
         },
         {
@@ -100,24 +106,17 @@
           "published": "Wed, 30 Dec 2026 11:30:30 GMT",
           "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
           "source": "BBC News"
-        },
-        {
-          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 10:28:38 GMT",
-          "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-          "source": "BBC News"
         }
       ],
       "ai_report": {
         "key_takeaway": "Second 48-hour ceasefire between Ukraine and Russia takes effect.",
-        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.229). Top story: Second 48-hour ceasefire between Ukraine and Russia takes effect.",
+        "summary": "12 headlines were curated for this category. Overall sentiment is mixed (-0.143). Top story: Second 48-hour ceasefire between Ukraine and Russia takes effect.",
         "key_themes": [
           "Second 48-hour ceasefire between Ukraine and Russia takes effect",
           "Cuba 'will not kneel before the empire', President Díaz-Canel says",
           "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-          "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-          "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+          "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
         ],
         "notable_headlines": [
           {
@@ -136,6 +135,11 @@
             "signal": "Risk"
           },
           {
+            "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+            "why_it_matters": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+            "signal": "Risk"
+          },
+          {
             "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
             "why_it_matters": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
             "signal": "Risk"
@@ -146,18 +150,13 @@
             "signal": "Risk"
           },
           {
-            "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
-            "why_it_matters": "The latest attacks have drawn condemnation from countries around the world.",
-            "signal": "Risk"
-          },
-          {
             "headline": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
             "why_it_matters": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
             "signal": "Risk"
           },
           {
-            "headline": "California reels from another winter storm as New Year's parade faces uncertainty",
-            "why_it_matters": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+            "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
+            "why_it_matters": "The latest attacks have drawn condemnation from countries around the world.",
             "signal": "Risk"
           }
         ],
@@ -176,7 +175,7 @@
             "Second 48-hour ceasefire between Ukraine and Russia takes effect",
             "Cuba 'will not kneel before the empire', President Díaz-Canel says",
             "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-            "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
+            "Australian supermarket giant Woolworths says cyber-attack cost it $647m"
           ],
           "confidence": "Medium"
         },
@@ -191,7 +190,7 @@
           "daily news briefing and analysis"
         ]
       },
-      "tweet_text": "World: Second 48-hour ceasefire between Ukraine and Russia takes effect\n\nWorld Sentiment: Mixed (-0.23)\n\nRead the full breakdown: https://tldrnews.info\n\n#Attack #Cuba #Owner #WorldNews #BreakingNews #News #Headlines #Trending"
+      "tweet_text": "World: Second 48-hour ceasefire between Ukraine and Russia takes effect\n\nWorld Sentiment: Mixed (-0.14)\n\nRead the full breakdown: https://tldrnews.info\n\n#Attack #Cuba #Owner #WorldNews #BreakingNews #News #Headlines #Trending"
     },
     "business": {
       "key": "business",
